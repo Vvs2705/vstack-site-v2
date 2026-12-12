@@ -146,7 +146,7 @@ export const comparativos: Comparativo[] = [
         criterion: 'Emissão de NFS-e centralizada (multi-município)',
         why: 'Parte dos municípios ainda está fora do padrão da NFS-e Nacional.',
         cells: [
-          { value: 'yes', note: 'Emite, cancela e baixa NFS-e de forma centralizada, com ou sem a NFS-e Nacional.' },
+          { value: 'partial', note: 'Cadastro e gestão das notas hoje; a emissão direta está em homologação.' },
           { value: 'depends', note: 'Depende da integração de cada produto; confirme a cobertura municipal necessária.', confirm: true },
           { value: 'no', note: 'Não é função de uma ferramenta de certificados.' },
           { value: 'no', note: 'Sem emissão; depende de alternar entre portais municipais.' },
@@ -166,7 +166,7 @@ export const comparativos: Comparativo[] = [
         criterion: 'Régua de cobrança de honorários (WhatsApp)',
         why: 'Cobrança manual consome horas e a inadimplência cresce sem acompanhamento.',
         cells: [
-          { value: 'yes', note: 'Controle de honorários e inadimplência com régua de cobrança pelo WhatsApp.' },
+          { value: 'partial', note: 'Controle de honorários e inadimplência hoje; a régua pelo WhatsApp está em preparação.' },
           { value: 'depends', note: 'Algumas suítes têm financeiro/cobrança; confirme se inclui régua por WhatsApp.', confirm: true },
           { value: 'no', note: 'Não se aplica.' },
           { value: 'no', note: 'Lembrete manual, um a um.' },
@@ -195,7 +195,7 @@ export const comparativos: Comparativo[] = [
     ],
     verdict: {
       bestFor:
-        'Escritórios de contabilidade e BPO fiscal que querem unificar certificados, obrigações, NFS-e, portal do cliente e cobrança em uma só central feita para contadores — em vez de somar quatro ferramentas e integrá-las na mão.',
+        'Escritórios de contabilidade e BPO fiscal que querem unificar certificados, obrigações, guias, portal do cliente e honorários em uma só central feita para contadores — em vez de somar quatro ferramentas e integrá-las na mão.',
       notFor:
         'Se o escritório já tem uma suíte contábil consolidada que atende bem e a dor não é a fragmentação de ferramentas, trocar tudo pode não compensar. O FiscWise brilha quando o problema é justamente a colcha de retalhos operacional — não como substituto de um sistema contábil tradicional já maduro na sua operação.',
     },
@@ -203,7 +203,7 @@ export const comparativos: Comparativo[] = [
       {
         question: 'O FiscWise substitui meu sistema contábil tradicional?',
         answer:
-          'Não necessariamente. O FiscWise é uma central operacional para o escritório (certificados, obrigações, NFS-e, portal do cliente, cobrança), e não pretende substituir um sistema contábil tradicional já maduro. Ele resolve a camada de controle e automação que costuma ficar espalhada em planilhas e ferramentas avulsas.',
+          'Não necessariamente. O FiscWise é uma central operacional para o escritório (certificados, obrigações, guias, portal do cliente, honorários), e não pretende substituir um sistema contábil tradicional já maduro. Ele resolve a camada de controle e automação que costuma ficar espalhada em planilhas e ferramentas avulsas.',
       },
       {
         question: 'O FiscWise é para empresas (PME) ou para contadores?',

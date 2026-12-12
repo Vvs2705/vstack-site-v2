@@ -17,7 +17,7 @@ const SITE_URL = 'https://www.vstack-solutions.com.br'
 
 const META_TITLE = 'Sistema para escritório de contabilidade com IA — FiscWise'
 const META_DESCRIPTION =
-  'FiscWise: o sistema que unifica a operação do escritório de contabilidade — cofre de certificados digitais A1/A3, NFS-e, obrigações fiscais, guias e honorários, com IA. Plano gratuito.'
+  'FiscWise: o sistema que unifica a operação do escritório de contabilidade — cofre de certificados digitais, obrigações fiscais, guias, honorários e portal do cliente, com IA. Teste grátis de 14 dias.'
 
 export const metadata: Metadata = {
   title: { absolute: META_TITLE },
@@ -26,7 +26,6 @@ export const metadata: Metadata = {
     'sistema para escritório de contabilidade',
     'software para contador',
     'sistema de gestão contábil',
-    'emissão de NFS-e',
     'gestão de certificados digitais',
     'cofre de certificados digitais',
     'controle de obrigações fiscais',
@@ -56,7 +55,7 @@ const fiscwiseJsonLd = {
   applicationCategory: 'BusinessApplication',
   operatingSystem: 'Web',
   description:
-    'Sistema de gestão para escritórios de contabilidade: cofre de certificados digitais A1/A3, emissão de NFS-e, calendário de obrigações fiscais, guias DAS/DARF/GPS/ISS, cobrança de honorários, portal do cliente e IA fiscal.',
+    'Sistema de gestão para escritórios de contabilidade: cofre de certificados digitais, calendário de obrigações fiscais, guias DAS/DARF/GPS/ISS, controle de honorários, fechamento mensal, portal do cliente e IA fiscal.',
   url: `${SITE_URL}/fiscwise`,
   provider: {
     '@type': 'Organization',
@@ -65,18 +64,15 @@ const fiscwiseJsonLd = {
   },
   offers: {
     '@type': 'Offer',
-    price: '0',
-    priceCurrency: 'BRL',
-    description: 'Plano gratuito para começar — sem cartão de crédito',
+    description: 'Teste grátis de 14 dias, sem cartão de crédito',
   },
   featureList: [
-    'Cofre de certificados digitais A1/A3 com alerta de validade',
-    'Emissão de NFS-e multi-município',
+    'Cofre de certificados digitais A1 e cadastro de A3, com alerta de validade',
     'Calendário de obrigações fiscais por regime, CNAE e município',
     'Controle de guias DAS, DARF, GPS e ISS',
-    'Integração com e-CAC / Receita Federal',
     'Portal do cliente self-service',
-    'Cobrança de honorários com régua no WhatsApp',
+    'Controle de honorários e inadimplência',
+    'Fechamento mensal com dossiê em PDF',
     'IA fiscal com masking de dados (LGPD)',
   ],
 }
@@ -130,26 +126,26 @@ const FEATURES = [
   {
     title: 'Cofre de certificados A1/A3',
     description:
-      'Armazenamento criptografado dos certificados digitais com alerta de validade (30 e 15 dias) e trilha de auditoria de quem usou, quando e onde.',
+      'Armazenamento criptografado dos certificados A1 e cadastro dos A3, com alerta de validade (30 e 15 dias) e trilha de auditoria de quem usou, quando e onde.',
     highlight: 'Alerta de validade',
   },
   {
-    title: 'Emissão de NFS-e',
+    title: 'Notas fiscais (NFS-e)',
     description:
-      'Emita, cancele e baixe NFS-e de forma centralizada — com ou sem a NFS-e Nacional, em qualquer município, sem alternar entre portais.',
-    highlight: 'Multi-município',
+      'Cadastro e gestão das notas de cada cliente num só lugar. A emissão direta, integrada à prefeitura e à NFS-e Nacional, está em homologação.',
+    highlight: 'Emissão em breve',
   },
   {
     title: 'Guias DAS, DARF, GPS e ISS',
     description:
-      'Registro e acompanhamento das guias de impostos por cliente, com status de pagamento e pendências visíveis em tempo real na carteira inteira.',
+      'Registro e acompanhamento das guias de impostos por cliente, com status de pagamento e pendências visíveis na carteira inteira.',
     highlight: 'Controle de pagamento',
   },
   {
-    title: 'e-CAC e Receita integrados',
+    title: 'e-CAC e Receita',
     description:
-      'Consulta de situação fiscal, procurações eletrônicas e caixa postal da Receita — acompanhamento fiscal de cada cliente sem sair do sistema.',
-    highlight: 'Situação fiscal',
+      'Consulta de situação fiscal, procurações eletrônicas e caixa postal da Receita sem sair do sistema. Depende da integração oficial com a Receita, que ainda não está disponível.',
+    highlight: 'Em breve',
   },
   {
     title: 'Portal do cliente',
@@ -160,8 +156,8 @@ const FEATURES = [
   {
     title: 'Honorários e cobrança',
     description:
-      'Controle de honorários e inadimplência com régua de cobrança automática pelo WhatsApp, o canal onde o cliente realmente responde.',
-    highlight: 'Régua no WhatsApp',
+      'Controle de honorários e inadimplência por cliente. A régua de cobrança automática pelo WhatsApp, pela API oficial, está em preparação.',
+    highlight: 'WhatsApp em breve',
   },
   {
     title: 'IA fiscal operacional',
@@ -175,12 +171,12 @@ const PROCESS_STEPS = [
   {
     step: '01',
     title: 'Cadastre o escritório e os clientes',
-    description: 'Importe a carteira de clientes em lote e configure os usuários da sua equipe.',
+    description: 'Cadastre a carteira de clientes e configure os usuários da sua equipe.',
   },
   {
     step: '02',
     title: 'Suba os certificados no cofre',
-    description: 'Os certificados A1/A3 entram no cofre criptografado e o monitoramento de validade começa na hora.',
+    description: 'Os certificados A1 entram no cofre criptografado, os A3 entram no cadastro, e o monitoramento de validade começa na hora.',
   },
   {
     step: '03',
@@ -189,24 +185,34 @@ const PROCESS_STEPS = [
   },
   {
     step: '04',
-    title: 'Opere no piloto automático',
-    description: 'Prazos, guias, NFS-e e honorários com alertas e IA. Sua equipe foca nas exceções, não na rotina.',
+    title: 'Acompanhe a carteira inteira',
+    description: 'Prazos, guias, honorários e o fechamento do mês com alertas e IA. Sua equipe foca nas exceções, não na rotina.',
   },
 ]
 
-const PLANS = [
+type Plan = {
+  name: string
+  price: string
+  period?: string
+  description: string
+  features: string[]
+  highlighted?: boolean
+  cta: string
+  href: string
+}
+
+const PLANS: Plan[] = [
   {
-    name: 'Gratuito',
-    price: 'R$ 0',
-    period: '/mês',
-    description: 'Para começar e testar com a carteira inicial.',
+    name: 'Teste grátis',
+    price: '14 dias',
+    description: 'Para conhecer o sistema com a sua carteira, sem cartão de crédito. Depois, você escolhe um plano pago.',
     features: [
       'Calendário de obrigações fiscais',
       'Controle de guias (DAS/DARF/GPS/ISS)',
-      'Cofre de certificados (limite inicial)',
-      'Cadastro de clientes',
+      'Cofre de certificados A1',
+      'Portal do cliente e fechamento mensal',
     ],
-    cta: 'Criar conta grátis',
+    cta: 'Começar teste grátis',
     href: APP_URL,
   },
   {
@@ -215,10 +221,10 @@ const PLANS = [
     description: 'Para escritórios em crescimento que querem tudo num lugar só.',
     features: [
       'Clientes ilimitados',
-      'Emissão de NFS-e multi-município',
       'Portal do cliente',
+      'Fechamento mensal com dossiê em PDF',
       'IA fiscal',
-      'Cobrança de honorários (WhatsApp)',
+      'Controle de honorários e inadimplência',
     ],
     highlighted: true,
     cta: 'Falar com especialista',
@@ -230,7 +236,7 @@ const PLANS = [
     description: 'Para alto volume e operações de BPO fiscal/contábil.',
     features: [
       'Multiusuário com permissões finas',
-      'Importação em lote',
+      'Migração assistida da carteira',
       'Relatórios de produtividade',
       'Onboarding assistido',
       'Suporte dedicado',
@@ -270,13 +276,13 @@ export default function FiscWisePage() {
                 </h1>
 
                 <p className="mt-6 max-w-xl text-pretty text-[16px] leading-8 text-[var(--text-2)]">
-                  O FiscWise reúne certificados digitais, emissão de NFS-e, obrigações fiscais, guias e cobrança de
-                  honorários numa só plataforma — com IA que antecipa prazos e pendências. Um sistema no lugar de quatro.
+                  O FiscWise reúne certificados digitais, obrigações fiscais, guias, honorários e o fechamento
+                  mensal numa só plataforma — com IA que antecipa prazos e pendências. Um sistema no lugar de quatro.
                 </p>
 
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                   <a href={APP_URL} target="_blank" rel="noopener" className="btn-primary px-6 py-3.5 text-[14px]">
-                    Criar conta grátis
+                    Começar teste grátis
                     <ArrowRight className="h-4 w-4" />
                   </a>
                   <Link href="/cotacao?produto=fiscwise" className="btn-outline px-6 py-3.5 text-[14px]">
@@ -286,8 +292,8 @@ export default function FiscWisePage() {
 
                 <div className="mt-10 grid max-w-xl grid-cols-1 gap-4 sm:grid-cols-3">
                   <Stat value="4 → 1" label="ferramentas numa só plataforma" />
-                  <Stat value="A1/A3" label="cofre com alerta de validade" />
-                  <Stat value="NFS-e" label="em qualquer município" />
+                  <Stat value="A1" label="cofre com alerta de validade" />
+                  <Stat value="14 dias" label="de teste grátis, sem cartão" />
                 </div>
               </div>
 
@@ -387,10 +393,10 @@ export default function FiscWisePage() {
             <div className="mb-12 text-center">
               <p className="eyebrow mb-4">Planos</p>
               <h2 className="font-display text-balance text-3xl font-bold text-[var(--text-1)] sm:text-4xl">
-                Preço fixo e previsível, sem taxa por nota.
+                Mensalidade por plano, sem taxa por nota.
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-[15px] leading-7 text-[var(--text-2)]">
-                Comece no plano gratuito. Os planos pagos não cobram por NF-e emitida nem por guia processada — quanto mais a carteira cresce, mais barato fica por cliente.
+                Comece com 14 dias grátis, sem cartão. Os planos pagos não cobram por nota emitida nem por guia processada, e o valor depende do porte da carteira.
               </p>
             </div>
             <div className="grid gap-5 lg:grid-cols-3">
@@ -478,8 +484,8 @@ export default function FiscWisePage() {
 
         <CTASection
           headline="Pronto para unificar a operação do seu escritório?"
-          description="Crie sua conta gratuita em minutos ou fale com um especialista para migrar sua carteira para o FiscWise."
-          ctaPrimaryLabel="Criar conta grátis"
+          description="Comece com 14 dias grátis, sem cartão, ou fale com um especialista para migrar sua carteira para o FiscWise."
+          ctaPrimaryLabel="Começar teste grátis"
           ctaPrimaryHref={APP_URL}
           ctaSecondaryLabel="Falar pelo WhatsApp"
           ctaSecondaryHref="https://wa.me/5511973358775"
@@ -503,7 +509,7 @@ function Stat({ value, label }: { value: string; label: string }) {
 function HeroPanel() {
   const rows = [
     { icon: ShieldAlert, label: 'Certificado A1 · Construtora Lima', meta: 'vence em 12 dias', tone: 'warn' },
-    { icon: FileText, label: 'NFS-e a emitir', meta: '8 notas', tone: 'accent' },
+    { icon: FileText, label: 'Notas a conferir', meta: '8 notas', tone: 'accent' },
     { icon: CalendarClock, label: 'DEFIS · entrega', meta: 'em 5 dias', tone: 'accent' },
     { icon: Receipt, label: 'Honorários em atraso', meta: '3 clientes', tone: 'danger' },
   ]
