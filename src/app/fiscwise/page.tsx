@@ -126,7 +126,7 @@ const FEATURES = [
   {
     title: 'Cofre de certificados A1/A3',
     description:
-      'Armazenamento criptografado dos certificados A1 e cadastro dos A3, com alerta de validade (30 e 15 dias) e trilha de auditoria de quem usou, quando e onde.',
+      'Armazenamento criptografado dos certificados A1 e cadastro dos A3, com alerta de validade (30 e 15 dias) e registro de cada uso do certificado.',
     highlight: 'Alerta de validade',
   },
   {
@@ -150,7 +150,7 @@ const FEATURES = [
   {
     title: 'Portal do cliente',
     description:
-      'Área self-service por cliente: envia documentos, baixa notas e acompanha guias — reduzindo o vai-e-volta e o backlog do escritório.',
+      'Área self-service por cliente: envia e baixa documentos e acompanha guias — reduzindo o vai-e-volta e o backlog do escritório.',
     highlight: 'Self-service',
   },
   {
@@ -162,7 +162,7 @@ const FEATURES = [
   {
     title: 'IA fiscal operacional',
     description:
-      'Leitura e classificação de documentos, recomendação de regime e priorização das obrigações do dia — com masking de CPF/CNPJ por padrão (LGPD).',
+      'Leitura e classificação de documentos, recomendação de regime e priorização das obrigações do dia — com masking de CPF/CNPJ na leitura de documentos (LGPD).',
     highlight: 'Com masking LGPD',
   },
 ]
@@ -220,7 +220,7 @@ const PLANS: Plan[] = [
     price: 'sob consulta',
     description: 'Para escritórios em crescimento que querem tudo num lugar só.',
     features: [
-      'Clientes ilimitados',
+      'Carteira maior de clientes',
       'Portal do cliente',
       'Fechamento mensal com dossiê em PDF',
       'IA fiscal',
@@ -531,7 +531,7 @@ function HeroPanel() {
             </span>
             <span className="text-[12px] font-bold text-[var(--text-1)]">FiscWise · Painel do contador</span>
           </div>
-          <span className="rounded-full bg-[var(--bg-deep)] px-2 py-0.5 text-[10px] font-semibold text-[var(--text-3)]">Hoje</span>
+          <span className="rounded-full bg-[var(--bg-deep)] px-2 py-0.5 text-[10px] font-semibold text-[var(--text-3)]">Exemplo</span>
         </div>
         <div className="grid gap-2.5">
           {rows.map(({ icon: Icon, label, meta, tone }) => (

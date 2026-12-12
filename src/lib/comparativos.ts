@@ -100,7 +100,7 @@ export const comparativos: Comparativo[] = [
     heading:
       'FiscWise vs. sistemas para escritório de contabilidade: como comparar',
     intro:
-      'Escritórios de contabilidade costumam montar a operação somando várias ferramentas: um sistema de gestão de obrigações, um cofre de certificados, um emissor de NFS-e e uma régua de cobrança. Este comparativo posiciona o FiscWise — uma central que reúne esses módulos para CONTADORES — diante das categorias de ferramentas que escritórios já usam (gestão/colaboração contábil, controle de certificados e obrigações). O objetivo é honesto: mostrar onde a abordagem "tudo-em-um" do FiscWise ajuda e onde uma ferramenta especializada ou já consolidada pode fazer mais sentido.',
+      'Escritórios de contabilidade costumam montar a operação somando várias ferramentas: um sistema de gestão de obrigações, um cofre de certificados, um emissor de NFS-e e uma régua de cobrança. Este comparativo posiciona o FiscWise — uma central para CONTADORES que já reúne certificados, obrigações, guias, honorários e portal do cliente, com emissão de NFS-e e cobrança por WhatsApp em preparação — diante das categorias de ferramentas que escritórios já usam (gestão/colaboração contábil, controle de certificados e obrigações). O objetivo é honesto: mostrar onde a abordagem "tudo-em-um" do FiscWise ajuda e onde uma ferramenta especializada ou já consolidada pode fazer mais sentido.',
     summary:
       'Onde a abordagem "tudo-em-um" do FiscWise para contadores se encaixa diante de ferramentas de gestão, colaboração e controle fiscal já usadas em escritórios.',
     product: { name: 'FiscWise', href: '/fiscwise' },
@@ -123,10 +123,10 @@ export const comparativos: Comparativo[] = [
         ],
       },
       {
-        criterion: 'Cofre de certificados digitais (A1/A3) com alerta de validade',
+        criterion: 'Cofre de certificados digitais com alerta de validade',
         why: 'Um A1 vencido trava a emissão de notas do cliente.',
         cells: [
-          { value: 'yes', note: 'Cofre nativo com alerta de 30 e 15 dias e trilha de auditoria de uso.' },
+          { value: 'yes', note: 'A1 no cofre cifrado e A3 no cadastro, com alerta de 30 e 15 dias e registro de uso.' },
           { value: 'depends', note: 'Depende da ferramenta; nem toda suíte de gestão tem cofre de certificados embutido.', confirm: true },
           { value: 'yes', note: 'É exatamente o que essa categoria de produto faz — mas isolada do resto.' },
           { value: 'no', note: 'Controle manual em planilha, com risco real de esquecer um vencimento.' },
@@ -176,7 +176,7 @@ export const comparativos: Comparativo[] = [
         criterion: 'IA aplicada à rotina fiscal',
         why: 'Classificar documentos e priorizar prazos economiza tempo de equipe.',
         cells: [
-          { value: 'yes', note: 'IA lê/classifica documentos e prioriza obrigações, com masking de CPF/CNPJ (LGPD).' },
+          { value: 'yes', note: 'IA lê/classifica documentos e prioriza obrigações, com masking de CPF/CNPJ nos documentos (LGPD).' },
           { value: 'depends', note: 'Cada vez mais comum, mas o escopo de IA varia muito entre ferramentas.', confirm: true },
           { value: 'no', note: 'Não se aplica.' },
           { value: 'no', note: 'Inexistente.' },
@@ -186,7 +186,7 @@ export const comparativos: Comparativo[] = [
         criterion: 'Custo somado de ferramentas',
         why: 'Somar quatro mensalidades + integração frágil encarece e gera retrabalho.',
         cells: [
-          { value: 'yes', note: 'Um sistema no lugar de quatro: preço fixo por plano, sem taxa por nota.' },
+          { value: 'yes', note: 'Uma central no lugar de várias ferramentas: mensalidade por plano, sem taxa por nota.' },
           { value: 'depends', note: 'Depende de quantas ferramentas você ainda precisaria manter em paralelo.', confirm: true },
           { value: 'depends', note: 'Custo isolado da ferramenta + as outras que continuam necessárias.', confirm: true },
           { value: 'yes', note: 'Aparentemente "grátis" — o custo é o retrabalho e o risco escondidos.' },
@@ -213,7 +213,7 @@ export const comparativos: Comparativo[] = [
       {
         question: 'Vale a pena trocar minhas ferramentas avulsas pelo FiscWise?',
         answer:
-          'Vale quando a sua dor é a fragmentação: você paga várias mensalidades e perde tempo integrando cofre de certificados, controle de obrigações, emissor de NFS-e e cobrança. Se uma única ferramenta já resolve bem o seu gargalo específico, avalie caso a caso.',
+          'Vale quando a sua dor é a fragmentação: você paga várias mensalidades e perde tempo integrando cofre de certificados, controle de obrigações, guias e honorários. A emissão de NFS-e e a cobrança por WhatsApp ainda estão em preparação no FiscWise. Se uma única ferramenta já resolve bem o seu gargalo específico, avalie caso a caso.',
       },
     ],
   },

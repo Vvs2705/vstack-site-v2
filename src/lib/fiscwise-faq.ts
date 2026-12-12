@@ -40,7 +40,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-certificados',
     question: 'Como o FiscWise controla certificados digitais que estão vencendo?',
     answer:
-      'O FiscWise guarda os certificados A1 num cofre criptografado e cadastra os A3 (que ficam em token ou cartão), com monitoramento automático de validade: você é avisado com 30 e 15 dias de antecedência antes de cada vencimento, com trilha de auditoria de quando e por quem cada certificado foi usado.\n\nEm uma carteira de algumas centenas de clientes, vence aproximadamente um certificado por dia — e um A1 expirado trava a emissão de notas. Os alertas tiram esse controle da planilha paralela.',
+      'O FiscWise guarda os certificados A1 num cofre criptografado e cadastra os A3 (que ficam em token ou cartão), com monitoramento automático de validade: o painel destaca os certificados que vencem em 30 e 15 dias, e cada uso do certificado fica registrado.\n\nEm uma carteira de algumas centenas de clientes, vence aproximadamente um certificado por dia — e um A1 expirado trava a emissão de notas. Os alertas tiram esse controle da planilha paralela.',
   },
   {
     id: 'faq-nfse-municipios',
@@ -70,13 +70,13 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-portal-cliente',
     question: 'Existe um portal do cliente para o escritório de contabilidade?',
     answer:
-      'Sim. Cada cliente do seu escritório recebe acesso a um portal próprio, por convite (magic link), onde pode enviar documentos, baixar notas e acompanhar suas guias — tudo self-service.\n\nIsso reduz o vai-e-volta de e-mails e WhatsApp e diminui o backlog do escritório, porque o cliente resolve sozinho o que antes virava tarefa para a sua equipe.',
+      'Sim. Cada cliente do seu escritório recebe acesso a um portal próprio, por convite (magic link), onde pode enviar e baixar documentos e acompanhar suas guias — tudo self-service.\n\nIsso reduz o vai-e-volta de e-mails e WhatsApp e diminui o backlog do escritório, porque o cliente resolve sozinho o que antes virava tarefa para a sua equipe.',
   },
   {
     id: 'faq-ia',
     question: 'Como a inteligência artificial ajuda na rotina contábil?',
     answer:
-      'A IA do FiscWise lê e classifica documentos fiscais, recomenda o enquadramento tributário e ajuda a priorizar as obrigações do dia — funcionando como um assistente que antecipa prazos e pendências.\n\nTodo o processamento aplica masking de CPF/CNPJ antes de enviar qualquer dado ao modelo, em conformidade com a LGPD.',
+      'A IA do FiscWise lê e classifica documentos fiscais, recomenda o enquadramento tributário e ajuda a priorizar as obrigações do dia — funcionando como um assistente que antecipa prazos e pendências.\n\nA leitura de documentos e os resumos aplicam masking de CPF/CNPJ antes de enviar o texto ao modelo, em linha com a LGPD.',
   },
   {
     id: 'faq-regimes',
@@ -94,19 +94,19 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-seguranca',
     question: 'O FiscWise é seguro e está em conformidade com a LGPD?',
     answer:
-      'Sim. A plataforma é multi-tenant com isolamento rígido por escritório (Row-Level Security no banco), criptografia em trânsito e em repouso, e princípio de menor privilégio — cada usuário enxerga apenas os clientes e módulos que seu perfil autoriza.\n\nEm conformidade com a LGPD, a IA aplica masking de CPF/CNPJ, há exclusão permanente de dados mediante solicitação e auditoria de acessos por usuário.',
+      'Sim. A plataforma é multi-tenant com isolamento rígido por escritório (Row-Level Security no banco), criptografia em trânsito e em repouso, e princípio de menor privilégio — cada usuário enxerga apenas os clientes e módulos que seu perfil autoriza.\n\nEm linha com a LGPD, a IA aplica masking de CPF/CNPJ na leitura de documentos, há exclusão permanente de dados mediante solicitação e auditoria de acessos por usuário.',
   },
   {
     id: 'faq-migracao',
     question: 'Já uso outro sistema. A migração para o FiscWise é complicada?',
     answer:
-      'Não. A equipe acompanha o mapeamento das entidades (clientes, certificados, obrigações), valida os dados antes da importação e roda testes de integridade após a carga — sem janela de downtime para a sua operação.\n\nEscritórios novos costumam ficar operacionais em cerca de 1 dia útil; migrações de outro sistema levam de 2 a 5 dias úteis, conforme o volume de histórico.',
+      'Não. A equipe acompanha o mapeamento das entidades (clientes, certificados, obrigações), valida os dados antes da importação e confere a carga depois.\n\nO prazo depende do volume de clientes e do histórico, e é combinado antes de começar.',
   },
 ]
 
 // ─── Diferenciais competitivos (fiéis ao produto real) ─────────────────────────
 // Ângulo: "um sistema no lugar de quatro" + cofre nativo + fechamento mensal
-// + IA fiscal + preço previsível. SEM Open Finance (não existe no produto).
+// + IA fiscal + sem taxa por nota. SEM Open Finance (não existe no produto).
 
 export const COMPETITOR_COMPARISON: CompetitorDifferential[] = [
   {
@@ -130,13 +130,13 @@ export const COMPETITOR_COMPARISON: CompetitorDifferential[] = [
   {
     title: 'IA que antecipa prazos e pendências',
     description:
-      'A inteligência artificial lê documentos, recomenda regime e prioriza as obrigações do dia, com masking de CPF/CNPJ por padrão (LGPD). Não é IA de marketing — é assistência na rotina fiscal real.',
+      'A inteligência artificial lê documentos, recomenda regime e prioriza as obrigações do dia, com masking de CPF/CNPJ na leitura de documentos (LGPD). Não é IA de marketing — é assistência na rotina fiscal real.',
     icon: 'Sparkles',
   },
   {
     title: 'Sem taxa por nota',
     description:
-      'Mensalidade por plano, independente de quantas notas ou guias você processa. Quanto mais a carteira cresce, mais barato fica por cliente atendido — o contrário do preço por transação dos concorrentes.',
+      'Mensalidade por plano, independente de quantas notas ou guias você processa — o contrário do preço por transação de muitos concorrentes.',
     icon: 'CircleDollarSign',
   },
   {
