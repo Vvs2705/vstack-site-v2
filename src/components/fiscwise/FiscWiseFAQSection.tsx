@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useRef } from 'react'
-import { motion, useInView, AnimatePresence } from 'framer-motion'
+import { motion, useInView } from 'framer-motion'
 import { ChevronDown } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import type { FiscWiseFAQItem } from '@/lib/fiscwise-faq'
@@ -67,29 +67,26 @@ function FAQItem({ item, isOpen, onToggle, index }: FAQItemProps) {
         </motion.span>
       </button>
 
-      <AnimatePresence initial={false}>
-        {isOpen && (
-          <motion.div
-            key="content"
-            id={`faq-panel-${item.id}`}
-            role="region"
-            aria-labelledby={`faq-btn-${item.id}`}
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
-            style={{ overflow: 'hidden' }}
-          >
-            <div className="px-5 pb-5 pt-1 space-y-3">
-              {paragraphs.map((para, i) => (
-                <p key={i} className="text-[14px] leading-7 text-[var(--text-2)]">
-                  {para}
-                </p>
-              ))}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {/* A resposta fica sempre no HTML (Google e leitura sem JS); só a altura anima. */}
+      <motion.div
+        id={`faq-panel-${item.id}`}
+        role="region"
+        aria-labelledby={`faq-btn-${item.id}`}
+        initial={false}
+        animate={{ height: isOpen ? 'auto' : 0, opacity: isOpen ? 1 : 0 }}
+        transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
+        style={{ overflow: 'hidden' }}
+        aria-hidden={!isOpen}
+        inert={!isOpen}
+      >
+        <div className="px-5 pb-5 pt-1 space-y-3">
+          {paragraphs.map((para, i) => (
+            <p key={i} className="text-[14px] leading-7 text-[var(--text-2)]">
+              {para}
+            </p>
+          ))}
+        </div>
+      </motion.div>
     </motion.div>
   )
 }

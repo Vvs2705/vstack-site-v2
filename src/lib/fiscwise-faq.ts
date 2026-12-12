@@ -118,7 +118,7 @@ export const COMPETITOR_COMPARISON: CompetitorDifferential[] = [
   {
     title: 'Cofre de certificados nativo',
     description:
-      'Certificados A1 no cofre e A3 no cadastro, com alerta de validade (30 e 15 dias) e trilha de auditoria de uso, embutidos na operação — não um produto avulso contratado à parte.',
+      'Certificados A1 no cofre e A3 no cadastro, com alerta de validade (30 e 15 dias) e registro de cada uso, embutidos na operação — não um produto avulso contratado à parte.',
     icon: 'ShieldCheck',
   },
   {

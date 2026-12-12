@@ -73,7 +73,7 @@ const fiscwiseJsonLd = {
     'Portal do cliente self-service',
     'Controle de honorários e inadimplência',
     'Fechamento mensal com dossiê em PDF',
-    'IA fiscal com masking de dados (LGPD)',
+    'IA fiscal com masking de CPF/CNPJ na leitura de documentos (LGPD)',
   ],
 }
 
@@ -453,7 +453,7 @@ export default function FiscWisePage() {
                 {[
                   { icon: Lock, text: 'Criptografia em trânsito (TLS) e em repouso' },
                   { icon: Shield, text: 'Isolamento multi-tenant por escritório (RLS)' },
-                  { icon: CheckCircle2, text: 'Masking de CPF/CNPJ na IA, conforme a LGPD' },
+                  { icon: CheckCircle2, text: 'Masking de CPF/CNPJ na leitura de documentos pela IA (LGPD)' },
                   { icon: CheckCircle2, text: 'Exclusão de dados e auditoria de acessos' },
                 ].map(({ icon: Icon, text }) => (
                   <li key={text} className="flex items-start gap-2.5 text-[13px] leading-6 text-[var(--text-1)]">

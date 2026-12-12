@@ -17,11 +17,11 @@ export const erpVLanding: ProductLandingData = {
   /* ── SEO ── */
   metaTitle: 'ERP-V — ERP fiscal brasileiro para PMEs',
   metaDescription:
-    'ERP fiscal modular para PMEs brasileiras: motor fiscal versionado por vigência (RTC 2026, CBS/IBS), NF-e/NFS-e/NFC-e e financeiro-contábil real (ledger, AP/AR, conciliação). O poder de um TOTVS sem o custo de um TOTVS.',
+    'Em desenvolvimento: ERP fiscal modular para PMEs brasileiras: motor fiscal versionado por vigência (RTC 2026, CBS/IBS), NF-e/NFS-e/NFC-e e financeiro-contábil real (ledger, AP/AR, conciliação). O poder de um TOTVS sem o custo de um TOTVS.',
   seoCategory: 'BusinessApplication',
   seoFeatureList: [
     'Motor fiscal versionado por vigência (RTC 2026, CBS/IBS)',
-    'Emissão de NF-e, NFS-e e NFC-e',
+    'Emissão de NF-e, NFS-e e NFC-e (em desenvolvimento)',
     'Financeiro core: contas a pagar e a receber',
     'Contabilidade real com ledger e partida dobrada',
     'Conciliação bancária e contábil',
@@ -31,17 +31,17 @@ export const erpVLanding: ProductLandingData = {
   ],
 
   /* ── Hero ── */
-  badge: 'ERP fiscal pronto para a reforma tributária',
+  badge: 'Em desenvolvimento · lista de espera aberta',
   heroTitle: 'O ERP fiscal que acompanha a lei brasileira — sem o custo de um TOTVS.',
   heroSubtitle:
     'ERP-V é o ERP modular para PMEs presas entre a planilha e o sistema corporativo caro. Motor fiscal versionado por vigência (RTC 2026, CBS/IBS), emissão fiscal completa e um financeiro-contábil de verdade — tudo num produto que a sua operação consegue pagar e a sua contabilidade consegue confiar.',
   heroHighlights: [
-    'Pronto para CBS/IBS e o RTC 2026',
-    'NF-e, NFS-e e NFC-e nativas',
+    'Motor fiscal para CBS/IBS e o RTC 2026',
+    'NF-e, NFS-e e NFC-e no roadmap',
     'Contabilidade e financeiro reais',
     'Multi-empresa com dados isolados',
   ],
-  primaryCta: 'Falar com especialista',
+  primaryCta: 'Entrar na lista de espera',
   secondaryCta: 'Ver planos',
 
   /* ── Problema / dores ── */
@@ -96,7 +96,7 @@ export const erpVLanding: ProductLandingData = {
       title: 'Emissão fiscal completa: NF-e, NFS-e e NFC-e',
       description:
         'Emita nota de produto, de serviço e de consumidor direto do ERP, com os cálculos de imposto saindo do mesmo motor que rege a sua contabilidade. Tudo num lugar, tudo coerente.',
-      highlight: 'Fiscal BR nativo',
+      highlight: 'Em desenvolvimento',
     },
     {
       title: 'Financeiro core de verdade: AP/AR e ledger',
@@ -226,13 +226,13 @@ export const erpVLanding: ProductLandingData = {
     },
   ],
   pricingNote:
-    'Valores sob consulta: o ERP-V é vendido de forma consultiva, com preço por módulo e porte da empresa. Os nomes e a composição dos planos são ilustrativos e podem ser ajustados na proposta. Fale com um especialista para um orçamento fechado para a sua operação.',
+    'O ERP-V está em desenvolvimento e ainda não está à venda. Valores sob consulta: o ERP-V será vendido de forma consultiva, com preço por módulo e porte da empresa. Os nomes e a composição dos planos são ilustrativos e podem ser ajustados na proposta. Fale com um especialista para um orçamento fechado para a sua operação.',
 
   /* ── FAQ ── */
   faq: [
     {
       q: 'O ERP-V já está preparado para a reforma tributária (RTC, CBS e IBS)?',
-      a: 'Sim. Esse é o diferencial central do ERP-V: o motor fiscal é versionado por vigência. Cada regra é amarrada à data em que passa a valer, então o sistema aplica a tributação correta para cada período — incluindo o RTC já obrigatório, a CBS e o IBS. Quando a legislação muda, a atualização entra sem você reconfigurar o sistema.',
+      a: 'É para isso que ele está sendo construído. O motor fiscal é versionado por vigência: cada regra é amarrada à data em que passa a valer, para aplicar a tributação correta de cada período, incluindo RTC, CBS e IBS. O ERP-V ainda está em desenvolvimento; entre na lista de espera para acompanhar.',
     },
     {
       q: 'Qual a diferença do ERP-V para usar planilha + Bling?',
@@ -263,5 +263,5 @@ export const erpVLanding: ProductLandingData = {
   /* ── CTA final ── */
   finalCtaTitle: 'Pare de remendar planilhas. Coloque a sua gestão num ERP de verdade.',
   finalCtaSubtitle:
-    'Fale com um especialista do ERP-V. Em uma conversa objetiva, entendemos a sua operação e o seu regime tributário e desenhamos a combinação de módulos certa para a sua empresa — pronta para a reforma e dentro do seu orçamento.',
+    'O ERP-V está em desenvolvimento. Entre na lista de espera e, numa conversa objetiva, entendemos a sua operação e o seu regime tributário e desenhamos a combinação de módulos certa para a sua empresa, dentro do seu orçamento.',
 }

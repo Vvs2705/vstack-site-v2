@@ -46,22 +46,19 @@ function FAQItemRow({ item, isOpen, onToggle, index }: FAQItemRowProps) {
         </motion.span>
       </button>
 
-      <AnimatePresence initial={false}>
-        {isOpen && (
-          <motion.div
-            key="answer"
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.35, ease: EASE }}
-            style={{ overflow: 'hidden' }}
-          >
-            <p className="border-t border-[var(--border)] px-5 py-4 text-[14px] leading-relaxed text-[var(--text-2)]">
-              {item.answer}
-            </p>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {/* A resposta fica sempre no HTML (Google e leitura sem JS); só a altura anima. */}
+      <motion.div
+        initial={false}
+        animate={{ height: isOpen ? 'auto' : 0, opacity: isOpen ? 1 : 0 }}
+        transition={{ duration: 0.35, ease: EASE }}
+        style={{ overflow: 'hidden' }}
+        aria-hidden={!isOpen}
+        inert={!isOpen}
+      >
+        <p className="border-t border-[var(--border)] px-5 py-4 text-[14px] leading-relaxed text-[var(--text-2)]">
+          {item.answer}
+        </p>
+      </motion.div>
     </motion.div>
   )
 }
