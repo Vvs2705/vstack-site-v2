@@ -100,7 +100,7 @@ export const comparativos: Comparativo[] = [
     heading:
       'FiscWise vs. sistemas para escritório de contabilidade: como comparar',
     intro:
-      'Escritórios de contabilidade costumam montar a operação somando várias ferramentas: um sistema de gestão de obrigações, um cofre de certificados, um emissor de NFS-e e uma régua de cobrança. Este comparativo posiciona o FiscWise — uma central que reúne esses módulos para CONTADORES — diante das categorias de ferramentas que escritórios já usam (gestão/colaboração contábil, controle de certificados e obrigações). O objetivo é honesto: mostrar onde a abordagem "tudo-em-um" do FiscWise ajuda e onde uma ferramenta especializada ou já consolidada pode fazer mais sentido.',
+      'Escritórios de contabilidade costumam montar a operação somando várias ferramentas: um sistema de gestão de obrigações, um cofre de certificados, um emissor de NFS-e e uma régua de cobrança. Este comparativo posiciona o FiscWise — uma central para CONTADORES que já reúne certificados, obrigações, guias, honorários e portal do cliente, com emissão de NFS-e e cobrança por WhatsApp em preparação — diante das categorias de ferramentas que escritórios já usam (gestão/colaboração contábil, controle de certificados e obrigações). O objetivo é honesto: mostrar onde a abordagem "tudo-em-um" do FiscWise ajuda e onde uma ferramenta especializada ou já consolidada pode fazer mais sentido.',
     summary:
       'Onde a abordagem "tudo-em-um" do FiscWise para contadores se encaixa diante de ferramentas de gestão, colaboração e controle fiscal já usadas em escritórios.',
     product: { name: 'FiscWise', href: '/fiscwise' },
@@ -123,10 +123,10 @@ export const comparativos: Comparativo[] = [
         ],
       },
       {
-        criterion: 'Cofre de certificados digitais (A1/A3) com alerta de validade',
+        criterion: 'Cofre de certificados digitais com alerta de validade',
         why: 'Um A1 vencido trava a emissão de notas do cliente.',
         cells: [
-          { value: 'yes', note: 'Cofre nativo com alerta de 30 e 15 dias e trilha de auditoria de uso.' },
+          { value: 'yes', note: 'A1 no cofre cifrado e A3 no cadastro, com alerta de 30 e 15 dias e registro de uso.' },
           { value: 'depends', note: 'Depende da ferramenta; nem toda suíte de gestão tem cofre de certificados embutido.', confirm: true },
           { value: 'yes', note: 'É exatamente o que essa categoria de produto faz — mas isolada do resto.' },
           { value: 'no', note: 'Controle manual em planilha, com risco real de esquecer um vencimento.' },
@@ -146,7 +146,7 @@ export const comparativos: Comparativo[] = [
         criterion: 'Emissão de NFS-e centralizada (multi-município)',
         why: 'Parte dos municípios ainda está fora do padrão da NFS-e Nacional.',
         cells: [
-          { value: 'yes', note: 'Emite, cancela e baixa NFS-e de forma centralizada, com ou sem a NFS-e Nacional.' },
+          { value: 'partial', note: 'Cadastro e gestão das notas hoje; a emissão direta está em homologação.' },
           { value: 'depends', note: 'Depende da integração de cada produto; confirme a cobertura municipal necessária.', confirm: true },
           { value: 'no', note: 'Não é função de uma ferramenta de certificados.' },
           { value: 'no', note: 'Sem emissão; depende de alternar entre portais municipais.' },
@@ -166,7 +166,7 @@ export const comparativos: Comparativo[] = [
         criterion: 'Régua de cobrança de honorários (WhatsApp)',
         why: 'Cobrança manual consome horas e a inadimplência cresce sem acompanhamento.',
         cells: [
-          { value: 'yes', note: 'Controle de honorários e inadimplência com régua de cobrança pelo WhatsApp.' },
+          { value: 'partial', note: 'Controle de honorários e inadimplência hoje; a régua pelo WhatsApp está em preparação.' },
           { value: 'depends', note: 'Algumas suítes têm financeiro/cobrança; confirme se inclui régua por WhatsApp.', confirm: true },
           { value: 'no', note: 'Não se aplica.' },
           { value: 'no', note: 'Lembrete manual, um a um.' },
@@ -176,7 +176,7 @@ export const comparativos: Comparativo[] = [
         criterion: 'IA aplicada à rotina fiscal',
         why: 'Classificar documentos e priorizar prazos economiza tempo de equipe.',
         cells: [
-          { value: 'yes', note: 'IA lê/classifica documentos e prioriza obrigações, com masking de CPF/CNPJ (LGPD).' },
+          { value: 'yes', note: 'IA lê/classifica documentos e prioriza obrigações, com masking de CPF/CNPJ nos documentos (LGPD).' },
           { value: 'depends', note: 'Cada vez mais comum, mas o escopo de IA varia muito entre ferramentas.', confirm: true },
           { value: 'no', note: 'Não se aplica.' },
           { value: 'no', note: 'Inexistente.' },
@@ -186,7 +186,7 @@ export const comparativos: Comparativo[] = [
         criterion: 'Custo somado de ferramentas',
         why: 'Somar quatro mensalidades + integração frágil encarece e gera retrabalho.',
         cells: [
-          { value: 'yes', note: 'Um sistema no lugar de quatro: preço fixo por plano, sem taxa por nota.' },
+          { value: 'yes', note: 'Uma central no lugar de várias ferramentas: mensalidade por plano, sem taxa por nota.' },
           { value: 'depends', note: 'Depende de quantas ferramentas você ainda precisaria manter em paralelo.', confirm: true },
           { value: 'depends', note: 'Custo isolado da ferramenta + as outras que continuam necessárias.', confirm: true },
           { value: 'yes', note: 'Aparentemente "grátis" — o custo é o retrabalho e o risco escondidos.' },
@@ -195,7 +195,7 @@ export const comparativos: Comparativo[] = [
     ],
     verdict: {
       bestFor:
-        'Escritórios de contabilidade e BPO fiscal que querem unificar certificados, obrigações, NFS-e, portal do cliente e cobrança em uma só central feita para contadores — em vez de somar quatro ferramentas e integrá-las na mão.',
+        'Escritórios de contabilidade e BPO fiscal que querem unificar certificados, obrigações, guias, portal do cliente e honorários em uma só central feita para contadores — em vez de somar quatro ferramentas e integrá-las na mão.',
       notFor:
         'Se o escritório já tem uma suíte contábil consolidada que atende bem e a dor não é a fragmentação de ferramentas, trocar tudo pode não compensar. O FiscWise brilha quando o problema é justamente a colcha de retalhos operacional — não como substituto de um sistema contábil tradicional já maduro na sua operação.',
     },
@@ -203,7 +203,7 @@ export const comparativos: Comparativo[] = [
       {
         question: 'O FiscWise substitui meu sistema contábil tradicional?',
         answer:
-          'Não necessariamente. O FiscWise é uma central operacional para o escritório (certificados, obrigações, NFS-e, portal do cliente, cobrança), e não pretende substituir um sistema contábil tradicional já maduro. Ele resolve a camada de controle e automação que costuma ficar espalhada em planilhas e ferramentas avulsas.',
+          'Não necessariamente. O FiscWise é uma central operacional para o escritório (certificados, obrigações, guias, portal do cliente, honorários), e não pretende substituir um sistema contábil tradicional já maduro. Ele resolve a camada de controle e automação que costuma ficar espalhada em planilhas e ferramentas avulsas.',
       },
       {
         question: 'O FiscWise é para empresas (PME) ou para contadores?',
@@ -213,7 +213,7 @@ export const comparativos: Comparativo[] = [
       {
         question: 'Vale a pena trocar minhas ferramentas avulsas pelo FiscWise?',
         answer:
-          'Vale quando a sua dor é a fragmentação: você paga várias mensalidades e perde tempo integrando cofre de certificados, controle de obrigações, emissor de NFS-e e cobrança. Se uma única ferramenta já resolve bem o seu gargalo específico, avalie caso a caso.',
+          'Vale quando a sua dor é a fragmentação: você paga várias mensalidades e perde tempo integrando cofre de certificados, controle de obrigações, guias e honorários. A emissão de NFS-e e a cobrança por WhatsApp ainda estão em preparação no FiscWise. Se uma única ferramenta já resolve bem o seu gargalo específico, avalie caso a caso.',
       },
     ],
   },

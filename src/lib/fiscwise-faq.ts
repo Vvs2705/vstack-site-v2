@@ -28,7 +28,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-o-que-e',
     question: 'O que é o FiscWise?',
     answer:
-      'O FiscWise é um sistema de gestão para escritórios de contabilidade que unifica, em uma só plataforma, o controle de clientes, certificados digitais, emissão de NFS-e, calendário de obrigações fiscais, guias (DAS, DARF, GPS, ISS), cobrança de honorários e portal do cliente — com inteligência artificial aplicada à rotina fiscal.\n\nNa prática, ele substitui a colcha de retalhos de quatro ou cinco ferramentas avulsas que o contador costuma manter, reduzindo retrabalho, custo somado de mensalidades e risco de perder um prazo.',
+      'O FiscWise é um sistema de gestão para escritórios de contabilidade que unifica, em uma só plataforma, o controle de clientes, certificados digitais, calendário de obrigações fiscais, guias (DAS, DARF, GPS, ISS), honorários, fechamento mensal e portal do cliente — com inteligência artificial aplicada à rotina fiscal.\n\nNa prática, ele substitui a colcha de retalhos de quatro ou cinco ferramentas avulsas que o contador costuma manter, reduzindo retrabalho, custo somado de mensalidades e risco de perder um prazo.',
   },
   {
     id: 'faq-para-quem',
@@ -40,13 +40,13 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-certificados',
     question: 'Como o FiscWise controla certificados digitais que estão vencendo?',
     answer:
-      'O FiscWise tem um cofre de certificados digitais A1/A3 com monitoramento automático de validade: você é avisado com 30 e 15 dias de antecedência antes de cada vencimento, com trilha de auditoria de quando e por quem cada certificado foi usado.\n\nEm uma carteira de algumas centenas de clientes, vence aproximadamente um certificado por dia — e um A1 expirado trava a emissão de notas. O cofre elimina esse risco sem você precisar de uma planilha paralela.',
+      'O FiscWise guarda os certificados A1 num cofre criptografado e cadastra os A3 (que ficam em token ou cartão), com monitoramento automático de validade: o painel destaca os certificados que vencem em 30 e 15 dias, e cada uso do certificado fica registrado.\n\nEm uma carteira de algumas centenas de clientes, vence aproximadamente um certificado por dia — e um A1 expirado trava a emissão de notas. Os alertas tiram esse controle da planilha paralela.',
   },
   {
     id: 'faq-nfse-municipios',
     question: 'O FiscWise emite NFS-e em vários municípios?',
     answer:
-      'Sim. O FiscWise emite NFS-e de forma centralizada, com cancelamento e geração de PDF/XML, independentemente de o município já ter aderido ou não ao ambiente da NFS-e Nacional.\n\nIsso resolve uma dor concreta de 2026: parte dos municípios ainda está fora do padrão Nacional e o emissor nacional tem apresentado instabilidade. Você emite no mesmo lugar, sem alternar entre portais municipais.',
+      'Ainda não. Hoje o FiscWise organiza o cadastro e a gestão das notas de cada cliente. A emissão direta, com cancelamento e PDF/XML, depende de homologação com as prefeituras e com a NFS-e Nacional, e está em andamento.\n\nO FiscWise não apresenta nenhuma nota simulada como oficial: quando a emissão estiver liberada para o seu município, ela aparece no sistema.',
   },
   {
     id: 'faq-obrigacoes',
@@ -64,19 +64,19 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-honorarios',
     question: 'Dá para cobrar os honorários dos clientes automaticamente?',
     answer:
-      'Sim. O FiscWise controla os honorários e a inadimplência da carteira e integra uma régua de cobrança pelo WhatsApp, o canal onde o cliente realmente responde.\n\nVocê para de gastar horas por mês enviando lembretes manuais e reduz a inadimplência sem precisar de um sistema de cobrança separado.',
+      'Em parte. O FiscWise já controla os honorários e a inadimplência de cada cliente da carteira, sem planilha paralela.\n\nA régua de cobrança automática pelo WhatsApp depende da API oficial do WhatsApp Business e está em preparação.',
   },
   {
     id: 'faq-portal-cliente',
     question: 'Existe um portal do cliente para o escritório de contabilidade?',
     answer:
-      'Sim. Cada cliente do seu escritório recebe acesso a um portal próprio, por convite (magic link), onde pode enviar documentos, baixar notas e acompanhar suas guias — tudo self-service.\n\nIsso reduz o vai-e-volta de e-mails e WhatsApp e diminui o backlog do escritório, porque o cliente resolve sozinho o que antes virava tarefa para a sua equipe.',
+      'Sim. Cada cliente do seu escritório recebe acesso a um portal próprio, por convite (magic link), onde pode enviar e baixar documentos e acompanhar suas guias — tudo self-service.\n\nIsso reduz o vai-e-volta de e-mails e WhatsApp e diminui o backlog do escritório, porque o cliente resolve sozinho o que antes virava tarefa para a sua equipe.',
   },
   {
     id: 'faq-ia',
     question: 'Como a inteligência artificial ajuda na rotina contábil?',
     answer:
-      'A IA do FiscWise lê e classifica documentos fiscais, recomenda o enquadramento tributário e ajuda a priorizar as obrigações do dia — funcionando como um assistente que antecipa prazos e pendências.\n\nTodo o processamento aplica masking de CPF/CNPJ antes de enviar qualquer dado ao modelo, em conformidade com a LGPD.',
+      'A IA do FiscWise lê e classifica documentos fiscais, recomenda o enquadramento tributário e ajuda a priorizar as obrigações do dia — funcionando como um assistente que antecipa prazos e pendências.\n\nA leitura de documentos e os resumos aplicam masking de CPF/CNPJ antes de enviar o texto ao modelo, em linha com a LGPD.',
   },
   {
     id: 'faq-regimes',
@@ -88,25 +88,25 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-precos',
     question: 'Quanto custa o FiscWise? Como são os planos?',
     answer:
-      'O FiscWise trabalha com preço fixo mensal por plano (Gratuito, Profissional e Escritório), sem taxa por nota emitida nem por guia processada — você sabe exatamente quanto paga, mesmo quando a carteira cresce.\n\nMuitos concorrentes cobram por NF-e emitida ou por transação de cobrança, modelo que penaliza justamente quem cresce. Há um plano gratuito para começar e testar sem compromisso.',
+      'O FiscWise cobra uma mensalidade por plano (Profissional e Escritório), sem taxa por nota emitida nem por guia processada. O valor depende do porte da carteira e vem na proposta.\n\nTodo escritório novo começa com 14 dias grátis, sem cartão de crédito, para testar com a própria carteira.',
   },
   {
     id: 'faq-seguranca',
     question: 'O FiscWise é seguro e está em conformidade com a LGPD?',
     answer:
-      'Sim. A plataforma é multi-tenant com isolamento rígido por escritório (Row-Level Security no banco), criptografia em trânsito e em repouso, e princípio de menor privilégio — cada usuário enxerga apenas os clientes e módulos que seu perfil autoriza.\n\nEm conformidade com a LGPD, a IA aplica masking de CPF/CNPJ, há exclusão permanente de dados mediante solicitação e auditoria de acessos por usuário.',
+      'Sim. A plataforma é multi-tenant com isolamento rígido por escritório (Row-Level Security no banco), criptografia em trânsito e em repouso, e princípio de menor privilégio — cada usuário enxerga apenas os clientes e módulos que seu perfil autoriza.\n\nEm linha com a LGPD, a IA aplica masking de CPF/CNPJ na leitura de documentos, há exclusão permanente de dados mediante solicitação e auditoria de acessos por usuário.',
   },
   {
     id: 'faq-migracao',
     question: 'Já uso outro sistema. A migração para o FiscWise é complicada?',
     answer:
-      'Não. A equipe acompanha o mapeamento das entidades (clientes, certificados, obrigações), valida os dados antes da importação e roda testes de integridade após a carga — sem janela de downtime para a sua operação.\n\nEscritórios novos costumam ficar operacionais em cerca de 1 dia útil; migrações de outro sistema levam de 2 a 5 dias úteis, conforme o volume de histórico.',
+      'Não. A equipe acompanha o mapeamento das entidades (clientes, certificados, obrigações), valida os dados antes da importação e confere a carga depois.\n\nO prazo depende do volume de clientes e do histórico, e é combinado antes de começar.',
   },
 ]
 
 // ─── Diferenciais competitivos (fiéis ao produto real) ─────────────────────────
-// Ângulo: "um sistema no lugar de quatro" + cofre nativo + NFS-e multi-município
-// + IA fiscal + preço previsível. SEM Open Finance (não existe no produto).
+// Ângulo: "um sistema no lugar de quatro" + cofre nativo + fechamento mensal
+// + IA fiscal + sem taxa por nota. SEM Open Finance (não existe no produto).
 
 export const COMPETITOR_COMPARISON: CompetitorDifferential[] = [
   {
@@ -118,25 +118,25 @@ export const COMPETITOR_COMPARISON: CompetitorDifferential[] = [
   {
     title: 'Cofre de certificados nativo',
     description:
-      'Certificados A1/A3 com alerta de validade (30 e 15 dias) e trilha de auditoria de uso, embutidos na operação — não um produto avulso contratado à parte. Nenhum certificado vence sem você saber.',
+      'Certificados A1 no cofre e A3 no cadastro, com alerta de validade (30 e 15 dias) e trilha de auditoria de uso, embutidos na operação — não um produto avulso contratado à parte.',
     icon: 'ShieldCheck',
   },
   {
-    title: 'NFS-e em qualquer município',
+    title: 'Fechamento mensal com dossiê',
     description:
-      'Emita, cancele e baixe NFS-e de forma centralizada, com ou sem a NFS-e Nacional — contornando a baixa adesão dos municípios e a instabilidade do emissor nacional em 2026.',
+      'Fechamento por competência de cada cliente, com dossiê em PDF gerado pelo sistema, pronto para arquivar ou enviar.',
     icon: 'FileText',
   },
   {
     title: 'IA que antecipa prazos e pendências',
     description:
-      'A inteligência artificial lê documentos, recomenda regime e prioriza as obrigações do dia, com masking de CPF/CNPJ por padrão (LGPD). Não é IA de marketing — é assistência na rotina fiscal real.',
+      'A inteligência artificial lê documentos, recomenda regime e prioriza as obrigações do dia, com masking de CPF/CNPJ na leitura de documentos (LGPD). Não é IA de marketing — é assistência na rotina fiscal real.',
     icon: 'Sparkles',
   },
   {
-    title: 'Preço fixo, sem taxa por nota',
+    title: 'Sem taxa por nota',
     description:
-      'Mensalidade previsível, independente de quantas NFS-e ou guias você processa. Quanto mais a carteira cresce, mais barato fica por cliente atendido — o contrário do preço por transação dos concorrentes.',
+      'Mensalidade por plano, independente de quantas notas ou guias você processa — o contrário do preço por transação de muitos concorrentes.',
     icon: 'CircleDollarSign',
   },
   {
