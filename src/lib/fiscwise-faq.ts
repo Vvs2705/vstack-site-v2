@@ -88,7 +88,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-precos',
     question: 'Quanto custa o FiscWise? Como são os planos?',
     answer:
-      'O FiscWise cobra uma mensalidade por plano (Profissional e Escritório), sem taxa por nota emitida nem por guia processada. O valor depende do porte da carteira e vem na proposta.\n\nTodo escritório novo começa com 14 dias grátis, sem cartão de crédito, para testar com a própria carteira.',
+      'São três planos: Intermediário, R$ 149 por mês, com até 80 clientes e 5 usuários; Premium, R$ 349 por mês, sem limite de clientes e usuários e com dossiê de fechamento em PDF; e Enterprise, sob consulta, com migração assistida e SLA dedicado. Nenhum cobra por nota emitida nem por guia processada.\n\nTodo escritório novo começa com 14 dias grátis, sem cartão de crédito, para testar com a própria carteira.',
   },
   {
     id: 'faq-seguranca',
