@@ -34,7 +34,7 @@ export default function ProductLanding({ data }: { data: ProductLandingData }) {
     offers: {
       '@type': 'Offer',
       priceCurrency: 'BRL',
-      availability: 'https://schema.org/InStock',
+      availability: data.inDevelopment ? 'https://schema.org/PreOrder' : 'https://schema.org/InStock',
       url: `${SITE_URL}${ctaHref}`,
     },
     featureList: data.seoFeatureList,

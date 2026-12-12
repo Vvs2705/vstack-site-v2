@@ -12,17 +12,18 @@ import type { ProductLandingData } from '@/lib/products/types'
  * (km/l abaixo de 80% da média histórica) e os dashboards de decisão.
  *
  * REGRA: nada de métrica/cliente/depoimento fabricado. Funcionalidades reais.
- * Preços por porte de frota são ILUSTRATIVOS — ver `pricingNote`.
+ * Produto em desenvolvimento (parado desde 09/2026): lista de espera, preços a definir.
  */
 export const fretamentoProLanding: ProductLandingData = {
   slug: 'fretamento-pro',
   name: 'Gestão Fretamento Pro',
+  inDevelopment: true,
   accent: '#2563EB',
 
   /* ── SEO ── */
   metaTitle: 'Gestão Fretamento Pro — Gestão de frota',
   metaDescription:
-    'Plataforma de gestão de frota e fretamento: viagens, motoristas, combustível com detecção de anomalia, manutenção e dashboards executivos em tempo real. Controle total da sua operação.',
+    'Plataforma de gestão de frota e fretamento, em desenvolvimento: viagens, motoristas, combustível com detecção de anomalia, manutenção e dashboards executivos. Lista de espera aberta.',
   seoCategory: 'BusinessApplication',
   seoFeatureList: [
     'Gestão de viagens com ciclo completo (planejada → confirmada → em andamento → concluída)',
@@ -41,7 +42,7 @@ export const fretamentoProLanding: ProductLandingData = {
     'Do planejamento da viagem ao abastecimento, o Gestão Fretamento Pro centraliza veículos, motoristas, rotas e custos — e avisa você quando o consumo de combustível sai da curva, antes do prejuízo virar rotina.',
   heroHighlights: [
     'Detecção automática de anomalia de combustível',
-    'Dashboards de decisão em tempo real',
+    'Dashboards de decisão com dado atualizado',
     'Ciclo de viagem ponta a ponta',
     'Multi-tenant e seguro',
   ],
@@ -90,7 +91,7 @@ export const fretamentoProLanding: ProductLandingData = {
       title: 'Dashboards executivo e operacional',
       description:
         'Visões de decisão para a diretoria e visões de chão de operação para quem toca o dia a dia. Frota, viagens, custos e combustível em painéis vivos, não em relatórios atrasados.',
-      highlight: 'Tempo real',
+      highlight: 'Dado atualizado',
     },
     {
       title: 'Viagens com ciclo de vida completo',
@@ -155,8 +156,8 @@ export const fretamentoProLanding: ProductLandingData = {
   outcomes: [
     'Desvios de combustível flagrados na hora, não no fim do mês',
     'Visibilidade total do status de cada viagem',
-    'Menos veículos parados por manutenção ou documento vencido',
-    'Custos de operação visíveis em tempo real',
+    'Menos veículos parados por manutenção atrasada',
+    'Custos de operação visíveis num painel só',
     'Fim das planilhas paralelas e do controle por WhatsApp',
     'Confirmação de viagem sem furo de veículo ou motorista',
     'Histórico organizado para resolver com o cliente',
@@ -166,7 +167,7 @@ export const fretamentoProLanding: ProductLandingData = {
   /* ── Planos ── */
   pricingTitle: 'Planos por porte da sua frota.',
   pricingSubtitle:
-    'Comece pelo tamanho da sua operação hoje e cresça sem trocar de sistema. Todos os planos incluem a detecção de anomalia de combustível.',
+    'Os planos vão acompanhar o tamanho da sua operação, para crescer sem trocar de sistema. Todos os planos incluem a detecção de anomalia de combustível.',
   plans: [
     {
       name: 'Frota Pequena',
@@ -199,17 +200,17 @@ export const fretamentoProLanding: ProductLandingData = {
     },
     {
       name: 'Enterprise',
-      price: 'Sob consulta',
+      price: 'A definir',
       description: 'Para grandes frotas e operações multi-filial que precisam de escala e flexibilidade.',
       features: [
         'Veículos ilimitados',
         'Tudo do plano Operação',
-        'Operação multi-tenant para várias filiais',
+        'Operação com várias filiais ou empresas',
         'Onboarding e implantação assistidos',
         'Integrações sob medida',
         'Gerente de conta dedicado',
       ],
-      ctaLabel: 'Falar com vendas',
+      ctaLabel: 'Entrar na lista de espera',
     },
   ],
   pricingNote:
@@ -250,5 +251,5 @@ export const fretamentoProLanding: ProductLandingData = {
   /* ── CTA final ── */
   finalCtaTitle: 'Tire a sua frota do escuro.',
   finalCtaSubtitle:
-    'Centralize a operação, flagre desvios de combustível na hora e decida com dado em tempo real. Entre na lista de espera do Gestão Fretamento Pro.',
+    'Centralize a operação, flagre desvios de combustível na hora e decida com dado atualizado. Entre na lista de espera do Gestão Fretamento Pro.',
 }

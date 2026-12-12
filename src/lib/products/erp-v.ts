@@ -7,17 +7,18 @@ import type { ProductLandingData } from '@/lib/products/types'
  * NF-e/NFS-e/NFC-e) + financeiro/contábil core real (ledger, AP/AR, reconciliação).
  *
  * REGRA: nenhum depoimento, logo ou métrica fabricada. Funcionalidades reais/
- * planejadas do produto. Preços ILUSTRATIVOS, sinalizados em `pricingNote`.
+ * planejadas do produto. Em desenvolvimento (parado desde 09/2026): lista de espera.
  */
 export const erpVLanding: ProductLandingData = {
   slug: 'erp-v',
   name: 'ERP-V',
+  inDevelopment: true,
   accent: '#4F46E5',
 
   /* ── SEO ── */
   metaTitle: 'ERP-V — ERP fiscal brasileiro para PMEs',
   metaDescription:
-    'Em desenvolvimento: ERP fiscal modular para PMEs brasileiras: motor fiscal versionado por vigência (RTC 2026, CBS/IBS), NF-e/NFS-e/NFC-e e financeiro-contábil real (ledger, AP/AR, conciliação). O poder de um TOTVS sem o custo de um TOTVS.',
+    'ERP fiscal modular para PMEs brasileiras, em desenvolvimento: motor fiscal versionado por vigência (RTC 2026, CBS/IBS), NF-e/NFS-e/NFC-e e financeiro-contábil real (ledger, AP/AR, conciliação). O poder de um TOTVS sem o custo de um TOTVS.',
   seoCategory: 'BusinessApplication',
   seoFeatureList: [
     'Motor fiscal versionado por vigência (RTC 2026, CBS/IBS)',
@@ -89,7 +90,7 @@ export const erpVLanding: ProductLandingData = {
     {
       title: 'Motor fiscal versionado por vigência',
       description:
-        'O coração do ERP-V: cada regra fiscal vive amarrada à sua data de vigência. Quando a lei muda — RTC, CBS, IBS, nova alíquota — o sistema aplica a regra certa para cada período, sem você reconfigurar nada. É assim que você fica pronto para a reforma tributária sem sustos.',
+        'O coração do ERP-V: cada regra fiscal vive amarrada à sua data de vigência. Quando a lei muda — RTC, CBS, IBS, nova alíquota — o sistema aplica a regra certa para cada período, sem você reconfigurar nada. É assim que o ERP-V vai deixar você pronto para a reforma tributária.',
       highlight: 'Diferencial central',
     },
     {
@@ -175,23 +176,23 @@ export const erpVLanding: ProductLandingData = {
   ],
 
   /* ── Planos ── */
-  pricingTitle: 'Planos por módulo e porte. Você paga pelo que usa.',
+  pricingTitle: 'Planos por módulo e porte. Você vai pagar pelo que usar.',
   pricingSubtitle:
     'Comece pelo essencial fiscal e cresça ativando módulos conforme a sua operação evolui. Sem o contrato corporativo de anos.',
   plans: [
     {
       name: 'Essencial Fiscal',
       price: 'Sob consulta',
-      description: 'Para a PME que precisa emitir e calcular imposto certo, já pronta para a reforma.',
+      description: 'Para a PME que precisa emitir e calcular imposto certo, pensado para a reforma.',
       features: [
         'Motor fiscal versionado por vigência',
-        'Emissão de NF-e, NFS-e e NFC-e',
+        'Emissão de NF-e, NFS-e e NFC-e (em desenvolvimento)',
         'Cadastros de produtos, clientes e fornecedores',
         'Atualizações fiscais (RTC, CBS/IBS) incluídas',
         'Empresa única (1 CNPJ)',
         'Suporte por e-mail',
       ],
-      ctaLabel: 'Falar com especialista',
+      ctaLabel: 'Entrar na lista de espera',
     },
     {
       name: 'Gestão Completa',
@@ -208,7 +209,7 @@ export const erpVLanding: ProductLandingData = {
         'Suporte prioritário',
       ],
       highlighted: true,
-      ctaLabel: 'Falar com especialista',
+      ctaLabel: 'Entrar na lista de espera',
     },
     {
       name: 'Enterprise',
@@ -222,11 +223,11 @@ export const erpVLanding: ProductLandingData = {
         'Integrações e fluxos personalizados',
         'SLA e gerente de conta dedicado',
       ],
-      ctaLabel: 'Falar com especialista',
+      ctaLabel: 'Entrar na lista de espera',
     },
   ],
   pricingNote:
-    'O ERP-V está em desenvolvimento e ainda não está à venda. Valores sob consulta: o ERP-V será vendido de forma consultiva, com preço por módulo e porte da empresa. Os nomes e a composição dos planos são ilustrativos e podem ser ajustados na proposta. Fale com um especialista para um orçamento fechado para a sua operação.',
+    'O ERP-V está em desenvolvimento e ainda não está à venda. Valores sob consulta: o ERP-V será vendido de forma consultiva, com preço por módulo e porte da empresa. Os nomes e a composição dos planos são ilustrativos e podem mudar até o lançamento. Entre na lista de espera para ser avisado.',
 
   /* ── FAQ ── */
   faq: [
@@ -248,7 +249,7 @@ export const erpVLanding: ProductLandingData = {
     },
     {
       q: 'Preciso ativar todos os módulos de uma vez?',
-      a: 'Não. O ERP-V é modular. Você pode começar pelo Essencial Fiscal — emissão e cálculo de imposto — e ativar financeiro, compras, vendas e estoque conforme a empresa cresce. Você paga pelo que usa e cresce sem trocar de sistema.',
+      a: 'Não. O ERP-V é modular. Você pode começar pelo Essencial Fiscal — emissão e cálculo de imposto — e ativar financeiro, compras, vendas e estoque conforme a empresa cresce. Você vai pagar pelo que usar e crescer sem trocar de sistema.',
     },
     {
       q: 'Como funciona a migração dos meus dados?',

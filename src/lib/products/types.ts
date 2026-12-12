@@ -56,6 +56,8 @@ export interface ProductLandingData {
   name: string
   /** Cor de identidade do produto (hex). Usada nos acentos visuais e CTA. */
   accent: string
+  /** Produto ainda não está à venda: o JSON-LD marca a oferta como PreOrder. */
+  inDevelopment?: boolean
 
   /* ── SEO ── */
   metaTitle: string
