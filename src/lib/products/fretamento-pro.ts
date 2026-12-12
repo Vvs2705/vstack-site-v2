@@ -12,41 +12,41 @@ import type { ProductLandingData } from '@/lib/products/types'
  * (km/l abaixo de 80% da média histórica) e os dashboards de decisão.
  *
  * REGRA: nada de métrica/cliente/depoimento fabricado. Funcionalidades reais.
- * Preços por porte de frota são ILUSTRATIVOS — ver `pricingNote`.
+ * Produto em desenvolvimento (parado desde 09/2026): lista de espera, preços a definir.
  */
 export const fretamentoProLanding: ProductLandingData = {
   slug: 'fretamento-pro',
   name: 'Gestão Fretamento Pro',
+  inDevelopment: true,
   accent: '#2563EB',
 
   /* ── SEO ── */
   metaTitle: 'Gestão Fretamento Pro — Gestão de frota',
   metaDescription:
-    'Plataforma de gestão de frota e fretamento: viagens, motoristas, combustível com detecção de anomalia, manutenção e dashboards executivos em tempo real. Controle total da sua operação.',
+    'Plataforma de gestão de frota e fretamento, em desenvolvimento: viagens, motoristas, combustível com detecção de anomalia, manutenção e dashboards executivos. Lista de espera aberta.',
   seoCategory: 'BusinessApplication',
   seoFeatureList: [
     'Gestão de viagens com ciclo completo (planejada → confirmada → em andamento → concluída)',
     'Cadastro de veículos, motoristas, rotas e clientes',
     'Controle de combustível com detecção automática de anomalia de consumo',
     'Gestão de manutenção preventiva e corretiva',
-    'Controle de documentos e vencimentos de frota e motoristas',
     'Registro de ocorrências operacionais',
     'Dashboards executivo, operacional, de frota e de combustível',
     'Operação multi-tenant com isolamento total de dados',
   ],
 
   /* ── Hero ── */
-  badge: 'Frota e fretamento sob controle',
+  badge: 'Em desenvolvimento · lista de espera aberta',
   heroTitle: 'A operação inteira da sua frota em uma plataforma só.',
   heroSubtitle:
     'Do planejamento da viagem ao abastecimento, o Gestão Fretamento Pro centraliza veículos, motoristas, rotas e custos — e avisa você quando o consumo de combustível sai da curva, antes do prejuízo virar rotina.',
   heroHighlights: [
     'Detecção automática de anomalia de combustível',
-    'Dashboards de decisão em tempo real',
+    'Dashboards de decisão com dado atualizado',
     'Ciclo de viagem ponta a ponta',
     'Multi-tenant e seguro',
   ],
-  primaryCta: 'Começar agora',
+  primaryCta: 'Entrar na lista de espera',
   secondaryCta: 'Ver planos',
 
   /* ── Problema ── */
@@ -91,7 +91,7 @@ export const fretamentoProLanding: ProductLandingData = {
       title: 'Dashboards executivo e operacional',
       description:
         'Visões de decisão para a diretoria e visões de chão de operação para quem toca o dia a dia. Frota, viagens, custos e combustível em painéis vivos, não em relatórios atrasados.',
-      highlight: 'Tempo real',
+      highlight: 'Dado atualizado',
     },
     {
       title: 'Viagens com ciclo de vida completo',
@@ -111,7 +111,7 @@ export const fretamentoProLanding: ProductLandingData = {
     {
       title: 'Documentos e vencimentos',
       description:
-        'Centralize documentos de veículos e motoristas e mantenha vencimentos no radar. Menos risco de multa, apreensão e viagem cancelada de última hora.',
+        'Centralize documentos de veículos e motoristas e mantenha vencimentos no radar. Módulo previsto para depois do lançamento.',
     },
     {
       title: 'Registro de ocorrências',
@@ -156,8 +156,8 @@ export const fretamentoProLanding: ProductLandingData = {
   outcomes: [
     'Desvios de combustível flagrados na hora, não no fim do mês',
     'Visibilidade total do status de cada viagem',
-    'Menos veículos parados por manutenção ou documento vencido',
-    'Custos de operação visíveis em tempo real',
+    'Menos veículos parados por manutenção atrasada',
+    'Custos de operação visíveis num painel só',
     'Fim das planilhas paralelas e do controle por WhatsApp',
     'Confirmação de viagem sem furo de veículo ou motorista',
     'Histórico organizado para resolver com o cliente',
@@ -167,27 +167,25 @@ export const fretamentoProLanding: ProductLandingData = {
   /* ── Planos ── */
   pricingTitle: 'Planos por porte da sua frota.',
   pricingSubtitle:
-    'Comece pelo tamanho da sua operação hoje e cresça sem trocar de sistema. Todos os planos incluem a detecção de anomalia de combustível e os dashboards.',
+    'Os planos vão acompanhar o tamanho da sua operação, para crescer sem trocar de sistema. Todos os planos incluem a detecção de anomalia de combustível.',
   plans: [
     {
       name: 'Frota Pequena',
-      price: 'R$ 349',
-      period: '/mês',
+      price: 'A definir',
       description: 'Para operações enxutas que querem sair do Excel e profissionalizar o controle.',
       features: [
         'Até 10 veículos ativos',
         'Gestão de viagens, motoristas e rotas',
         'Controle de combustível com detecção de anomalia',
-        'Controle de manutenção e documentos',
+        'Controle de manutenção',
         'Dashboard operacional',
         'Suporte por e-mail',
       ],
-      ctaLabel: 'Começar agora',
+      ctaLabel: 'Entrar na lista de espera',
     },
     {
       name: 'Operação',
-      price: 'R$ 899',
-      period: '/mês',
+      price: 'A definir',
       description: 'Para empresas de fretamento que precisam de visão executiva e operação no controle.',
       features: [
         'Até 50 veículos ativos',
@@ -198,25 +196,25 @@ export const fretamentoProLanding: ProductLandingData = {
         'Suporte prioritário',
       ],
       highlighted: true,
-      ctaLabel: 'Assinar o Fretamento Pro',
+      ctaLabel: 'Entrar na lista de espera',
     },
     {
       name: 'Enterprise',
-      price: 'Sob consulta',
+      price: 'A definir',
       description: 'Para grandes frotas e operações multi-filial que precisam de escala e flexibilidade.',
       features: [
         'Veículos ilimitados',
         'Tudo do plano Operação',
-        'Operação multi-tenant para várias filiais',
+        'Operação com várias filiais ou empresas',
         'Onboarding e implantação assistidos',
         'Integrações sob medida',
         'Gerente de conta dedicado',
       ],
-      ctaLabel: 'Falar com vendas',
+      ctaLabel: 'Entrar na lista de espera',
     },
   ],
   pricingNote:
-    'Valores ilustrativos para referência inicial — os preços finais e os limites de cada plano serão confirmados na proposta. Fale com a gente para o valor exato da sua operação.',
+    'O Gestão Fretamento Pro está em desenvolvimento e ainda não está à venda. Os valores e os limites de cada plano serão definidos no lançamento; entre na lista de espera para ser avisado.',
 
   /* ── FAQ ── */
   faq: [
@@ -241,17 +239,17 @@ export const fretamentoProLanding: ProductLandingData = {
       a: 'Cada viagem percorre um fluxo controlado — de planejada a confirmada, depois em andamento e concluída. Na confirmação, o sistema valida se veículo e motorista estão aptos, evitando que algo saia errado. Você sempre sabe em que estágio cada viagem está.',
     },
     {
-      q: 'Os preços dos planos são definitivos?',
-      a: 'Os valores exibidos são ilustrativos, para você ter uma referência inicial. O preço final e os limites de cada plano são confirmados na proposta, de acordo com o porte e as necessidades da sua frota.',
+      q: 'Quanto custa?',
+      a: 'Os valores ainda não foram definidos: o produto está em desenvolvimento. Eles saem no lançamento, de acordo com o porte da frota.',
     },
     {
       q: 'Como começo a usar?',
-      a: 'Clique em "Começar agora" ou "Ver planos", escolha o porte da sua operação e fale com a gente. Ajudamos no cadastro inicial da frota para você colocar a operação no ar rápido.',
+      a: 'O Gestão Fretamento Pro está em desenvolvimento. Clique em "Entrar na lista de espera" e conte o porte da sua operação: avisamos você quando abrir e ajudamos no cadastro inicial da frota.',
     },
   ],
 
   /* ── CTA final ── */
   finalCtaTitle: 'Tire a sua frota do escuro.',
   finalCtaSubtitle:
-    'Centralize a operação, flagre desvios de combustível na hora e decida com dado em tempo real. Comece agora com o Gestão Fretamento Pro.',
+    'Centralize a operação, flagre desvios de combustível na hora e decida com dado atualizado. Entre na lista de espera do Gestão Fretamento Pro.',
 }
