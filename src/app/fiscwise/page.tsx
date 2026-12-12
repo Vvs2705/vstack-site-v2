@@ -211,11 +211,12 @@ const PLANS: Plan[] = [
     name: 'Intermediário',
     price: 'R$ 149',
     period: '/mês',
-    description: 'Para escritórios em crescimento.',
+    description: 'Para escritórios pequenos e médios.',
     features: [
       'Até 80 clientes e 5 usuários',
       'Calendário de obrigações e controle de guias',
       'Cofre de certificados A1 e portal do cliente',
+      'Fechamento mensal com dossiê em PDF',
       'IA fiscal: 20 consultas por mês',
     ],
     cta: 'Começar teste grátis',
@@ -229,7 +230,7 @@ const PLANS: Plan[] = [
     features: [
       'Tudo do Intermediário',
       'Clientes e usuários sem limite',
-      'Dossiê de fechamento mensal em PDF',
+      'Relatório em PDF das simulações da calculadora',
       'IA fiscal sem limite mensal',
     ],
     highlighted: true,
@@ -401,7 +402,7 @@ export default function FiscWisePage() {
                 Mensalidade por plano, sem taxa por nota.
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-[15px] leading-7 text-[var(--text-2)]">
-                Todo plano começa com 14 dias grátis, sem cartão. Nenhum cobra por nota emitida nem por guia processada.
+                Intermediário e Premium começam com 14 dias grátis, sem cartão. Nenhum plano cobra por nota emitida nem por guia processada.
               </p>
             </div>
             <div className="grid gap-5 lg:grid-cols-3">
@@ -413,7 +414,7 @@ export default function FiscWisePage() {
                 >
                   {plan.highlighted && (
                     <span className="mb-3 inline-flex w-fit rounded-full bg-[var(--accent)] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-white">
-                      Mais escolhido
+                      Recomendado
                     </span>
                   )}
                   <h3 className="font-display text-xl font-bold text-[var(--text-1)]">{plan.name}</h3>
@@ -437,7 +438,7 @@ export default function FiscWisePage() {
               ))}
             </div>
             <p className="mx-auto mt-6 max-w-2xl text-center text-[12px] leading-6 text-[var(--text-3)]">
-              Os valores dos planos pagos são definidos conforme o porte da carteira. Fale com a gente para uma proposta sob medida.
+              Precisa de contrato, SLA ou migração sob medida? O plano Enterprise é ajustado com a gente.
             </p>
           </Container>
         </Section>

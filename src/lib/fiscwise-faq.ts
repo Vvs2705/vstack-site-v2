@@ -88,7 +88,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-precos',
     question: 'Quanto custa o FiscWise? Como são os planos?',
     answer:
-      'São três planos: Intermediário, R$ 149 por mês, com até 80 clientes e 5 usuários; Premium, R$ 349 por mês, sem limite de clientes e usuários e com dossiê de fechamento em PDF; e Enterprise, sob consulta, com migração assistida e SLA dedicado. Nenhum cobra por nota emitida nem por guia processada.\n\nTodo escritório novo começa com 14 dias grátis, sem cartão de crédito, para testar com a própria carteira.',
+      'São três planos: Intermediário, R$ 149 por mês, com até 80 clientes e 5 usuários; Premium, R$ 349 por mês, sem limite de clientes e usuários e com relatório em PDF das simulações; e Enterprise, sob consulta, com migração assistida e SLA dedicado. Nenhum cobra por nota emitida nem por guia processada. Todos têm o fechamento mensal com dossiê em PDF.\n\nIntermediário e Premium começam com 14 dias grátis, sem cartão de crédito, para testar com a própria carteira.',
   },
   {
     id: 'faq-seguranca',
