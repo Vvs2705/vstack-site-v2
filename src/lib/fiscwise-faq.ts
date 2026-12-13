@@ -76,7 +76,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-ia',
     question: 'Como a inteligência artificial ajuda na rotina contábil?',
     answer:
-      'A IA do FiscWise lê e classifica documentos fiscais, recomenda o enquadramento tributário e ajuda a priorizar as obrigações do dia — funcionando como um assistente que antecipa prazos e pendências.\n\nA leitura de documentos e os resumos aplicam masking de CPF/CNPJ antes de enviar o texto ao modelo, em linha com a LGPD.',
+      'A IA do FiscWise lê e classifica documentos fiscais, recomenda o enquadramento tributário e ajuda a priorizar as obrigações do dia — funcionando como um assistente que antecipa prazos e pendências.\n\nAntes de qualquer texto ir para o modelo de IA, o FiscWise troca CPF e CNPJ por marcadores, no chat, na leitura de documentos e nos resumos. O número verdadeiro fica só no cadastro do cliente, dentro do sistema, em linha com a LGPD.',
   },
   {
     id: 'faq-regimes',
@@ -94,7 +94,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-seguranca',
     question: 'O FiscWise é seguro e está em conformidade com a LGPD?',
     answer:
-      'Sim. A plataforma é multi-tenant com isolamento rígido por escritório (Row-Level Security no banco), criptografia em trânsito e em repouso, e princípio de menor privilégio — cada usuário enxerga apenas os clientes e módulos que seu perfil autoriza.\n\nEm linha com a LGPD, a IA aplica masking de CPF/CNPJ na leitura de documentos, há exclusão permanente de dados mediante solicitação e auditoria de acessos por usuário.',
+      'Sim. A plataforma é multi-tenant com isolamento rígido por escritório (Row-Level Security no banco), criptografia em trânsito e em repouso, e princípio de menor privilégio — cada usuário enxerga apenas os clientes e módulos que seu perfil autoriza.\n\nEm linha com a LGPD, CPF e CNPJ são mascarados em tudo o que vai para a IA (chat, leitura de documentos e resumos), há exclusão permanente de dados mediante solicitação e auditoria de acessos por usuário.',
   },
   {
     id: 'faq-migracao',
