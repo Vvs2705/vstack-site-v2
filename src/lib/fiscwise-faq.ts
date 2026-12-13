@@ -76,7 +76,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-ia',
     question: 'Como a inteligência artificial ajuda na rotina contábil?',
     answer:
-      'A IA do FiscWise lê e classifica documentos fiscais, recomenda o enquadramento tributário e ajuda a priorizar as obrigações do dia — funcionando como um assistente que antecipa prazos e pendências.\n\nA leitura de documentos e os resumos aplicam masking de CPF/CNPJ antes de enviar o texto ao modelo, em linha com a LGPD.',
+      'A IA do FiscWise lê e classifica documentos fiscais, recomenda o enquadramento tributário e ajuda a priorizar as obrigações do dia — funcionando como um assistente que antecipa prazos e pendências.\n\nAntes de enviar texto ao modelo de IA, o FiscWise troca CPF e CNPJ nos formatos usuais por marcadores, no chat, na leitura de documentos e nos resumos. Assim o número verdadeiro não sai do FiscWise para a IA, em linha com a LGPD.',
   },
   {
     id: 'faq-regimes',
@@ -94,7 +94,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-seguranca',
     question: 'O FiscWise é seguro e está em conformidade com a LGPD?',
     answer:
-      'Sim. A plataforma é multi-tenant com isolamento rígido por escritório (Row-Level Security no banco), criptografia em trânsito e em repouso, e princípio de menor privilégio — cada usuário enxerga apenas os clientes e módulos que seu perfil autoriza.\n\nEm linha com a LGPD, a IA aplica masking de CPF/CNPJ na leitura de documentos, há exclusão permanente de dados mediante solicitação e auditoria de acessos por usuário.',
+      'Sim. A plataforma é multi-tenant com isolamento rígido por escritório (Row-Level Security no banco), criptografia em trânsito e em repouso, e princípio de menor privilégio — cada usuário enxerga apenas os clientes e módulos que seu perfil autoriza.\n\nEm linha com a LGPD, CPF e CNPJ nos formatos usuais são mascarados antes de ir para a IA (chat, leitura de documentos e resumos), há exclusão permanente de dados mediante solicitação e auditoria de acessos por usuário.',
   },
   {
     id: 'faq-migracao',
@@ -130,7 +130,7 @@ export const COMPETITOR_COMPARISON: CompetitorDifferential[] = [
   {
     title: 'IA que antecipa prazos e pendências',
     description:
-      'A inteligência artificial lê documentos, recomenda regime e prioriza as obrigações do dia, com masking de CPF/CNPJ na leitura de documentos (LGPD). Não é IA de marketing — é assistência na rotina fiscal real.',
+      'A inteligência artificial lê documentos, recomenda regime e prioriza as obrigações do dia, com masking de CPF/CNPJ no chat, nos documentos e nos resumos (LGPD). Não é IA de marketing — é assistência na rotina fiscal real.',
     icon: 'Sparkles',
   },
   {

@@ -176,7 +176,7 @@ export const comparativos: Comparativo[] = [
         criterion: 'IA aplicada à rotina fiscal',
         why: 'Classificar documentos e priorizar prazos economiza tempo de equipe.',
         cells: [
-          { value: 'yes', note: 'IA lê/classifica documentos e prioriza obrigações, com masking de CPF/CNPJ nos documentos (LGPD).' },
+          { value: 'yes', note: 'IA lê/classifica documentos e prioriza obrigações, com masking de CPF/CNPJ no chat e nos documentos (LGPD).' },
           { value: 'depends', note: 'Cada vez mais comum, mas o escopo de IA varia muito entre ferramentas.', confirm: true },
           { value: 'no', note: 'Não se aplica.' },
           { value: 'no', note: 'Inexistente.' },
