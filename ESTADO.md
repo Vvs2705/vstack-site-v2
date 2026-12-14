@@ -9,6 +9,7 @@ conferido_em: 2026-11-22
 ## Onde paramos
 - O site é a vitrine da V-STACK: apresenta a empresa, as landings dos produtos, o blog e os formulários que captam contato.
 - O que foi mesclado na `main` mais recentemente (e que publica na Vercel): reposicionamento para vender sites, sistemas, automação e jogos (PR #13), home refeita por funil (PR #14) e páginas do FiscWise sem a promessa de Open Banking (PR #15).
+- 14/12/2026: a página /fiscwise, o FAQ e o comparativo deixaram de prometer SLA, "4 → 1", alerta em 15 dias e IA que prioriza obrigações (SITE-01, PR #22); o certificado aparece como "o painel destaca os que vencem nos próximos 30 dias" até o aviso por e-mail (CER-01/CER-03) entrar no FiscWise.
 - Em andamento: o PR #12 (o contato não se perde se o banco cair) está aberto desde 21/10 e precisa de revisão e de atualização com a `main`. Há também 6 PRs do Dependabot abertos desde julho.
 - Próximo passo sugerido: decidir o PR #12 e criar os primeiros testes automáticos (hoje não existe nenhum).
 - Depende de você: aprovar qualquer merge (cada merge na `main` vai para produção), decidir os PRs do Dependabot e quais branches antigos podem ser apagados.
