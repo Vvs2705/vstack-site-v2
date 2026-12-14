@@ -102,9 +102,9 @@ const breadcrumbJsonLd = breadcrumbList([
 const PAIN_POINTS = [
   {
     icon: Layers,
-    title: 'Quatro sistemas, quatro mensalidades',
+    title: 'Planilhas que não conversam',
     description:
-      'ERP contábil, cofre de certificado, automação fiscal e cobrança — cada um numa aba, com dados que não conversam e custos que se somam todo mês.',
+      'Clientes num arquivo, prazos no caderno, guias no e-mail e honorários em outro lugar. Nada conversa, e o retrabalho se soma todo mês.',
   },
   {
     icon: ShieldAlert,
@@ -130,7 +130,7 @@ const FEATURES = [
   {
     title: 'Cofre de certificados A1/A3',
     description:
-      'Armazenamento criptografado dos certificados A1 e cadastro dos A3, com alerta de validade (30 e 15 dias) e registro de cada uso do certificado.',
+      'Os A1 ficam guardados com criptografia, os A3 entram no cadastro, e o painel destaca os que vencem nos próximos 30 dias. Cada uso do certificado A1 fica registrado.',
     highlight: 'Alerta de validade',
   },
   {
@@ -166,7 +166,7 @@ const FEATURES = [
   {
     title: 'IA fiscal operacional',
     description:
-      'Leitura e classificação de documentos, recomendação de regime e priorização das obrigações do dia — com masking de CPF/CNPJ antes do envio à IA (LGPD).',
+      'Lê e classifica documentos, resume riscos e pendências de cada cliente e simula o regime mais vantajoso, com CPF e CNPJ trocados por marcadores antes do envio à IA (LGPD). Os resultados são estimativas para o contador validar.',
     highlight: 'Com masking LGPD',
   },
 ]
@@ -175,7 +175,7 @@ const PROCESS_STEPS = [
   {
     step: '01',
     title: 'Cadastre o escritório e os clientes',
-    description: 'Cadastre a carteira de clientes e configure os usuários da sua equipe.',
+    description: 'Importe os clientes por planilha e configure os usuários da sua equipe.',
   },
   {
     step: '02',
@@ -243,8 +243,7 @@ const PLANS: Plan[] = [
     description: 'Para redes e grandes escritórios.',
     features: [
       'Tudo do Premium',
-      'Migração assistida da carteira',
-      'SLA dedicado',
+      'Ajuda para importar a carteira por planilha',
       'Contrato personalizado',
     ],
     cta: 'Falar com especialista',
@@ -283,7 +282,7 @@ export default function FiscWisePage() {
 
                 <p className="mt-6 max-w-xl text-pretty text-[16px] leading-8 text-[var(--text-2)]">
                   O FiscWise reúne certificados digitais, obrigações fiscais, guias, honorários e o fechamento
-                  mensal numa só plataforma — com IA que antecipa prazos e pendências. Um sistema no lugar de quatro.
+                  mensal numa só plataforma, com IA que lê documentos e resume os riscos e as pendências de cada cliente.
                 </p>
 
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -297,7 +296,7 @@ export default function FiscWisePage() {
                 </div>
 
                 <div className="mt-10 grid max-w-xl grid-cols-1 gap-4 sm:grid-cols-3">
-                  <Stat value="4 → 1" label="ferramentas numa só plataforma" />
+                  <Stat value="1 lugar" label="carteira, prazos, guias e honorários" />
                   <Stat value="A1" label="cofre com alerta de validade" />
                   <Stat value="14 dias" label="de teste grátis, sem cartão" />
                 </div>
@@ -386,8 +385,8 @@ export default function FiscWisePage() {
           <Container>
             <SectionHeader
               eyebrow="Por que o FiscWise"
-              title="Um sistema no lugar de quatro"
-              description="Enquanto ERPs contábeis são pesados, e os cofres de certificado e a automação fiscal são produtos avulsos, o FiscWise entrega o conjunto completo — com a simplicidade e o preço de quem nasceu na nuvem."
+              title="Carteira, prazos, guias e honorários num só lugar"
+              description="Enquanto ERPs contábeis são pesados e o cofre de certificados costuma ser um produto avulso, o FiscWise junta a rotina do escritório num painel só, com a simplicidade e o preço de quem nasceu na nuvem."
             />
             <FiscWiseComparisonSection comparisons={COMPETITOR_COMPARISON} />
           </Container>
@@ -438,7 +437,7 @@ export default function FiscWisePage() {
               ))}
             </div>
             <p className="mx-auto mt-6 max-w-2xl text-center text-[12px] leading-6 text-[var(--text-3)]">
-              Precisa de contrato, SLA ou migração sob medida? O plano Enterprise é ajustado com a gente.
+              Precisa de contrato personalizado ou de ajuda para importar a carteira? O plano Enterprise é ajustado com a gente.
             </p>
           </Container>
         </Section>
@@ -490,7 +489,7 @@ export default function FiscWisePage() {
 
         <CTASection
           headline="Pronto para unificar a operação do seu escritório?"
-          description="Comece com 14 dias grátis, sem cartão, ou fale com um especialista para migrar sua carteira para o FiscWise."
+          description="Comece com 14 dias grátis, sem cartão: importe seus clientes por planilha e veja o calendário montado."
           ctaPrimaryLabel="Começar teste grátis"
           ctaPrimaryHref={APP_URL}
           ctaSecondaryLabel="Falar pelo WhatsApp"

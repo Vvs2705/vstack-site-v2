@@ -28,7 +28,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-o-que-e',
     question: 'O que é o FiscWise?',
     answer:
-      'O FiscWise é um sistema de gestão para escritórios de contabilidade que unifica, em uma só plataforma, o controle de clientes, certificados digitais, calendário de obrigações fiscais, guias (DAS, DARF, GPS, ISS), honorários, fechamento mensal e portal do cliente — com inteligência artificial aplicada à rotina fiscal.\n\nNa prática, ele substitui a colcha de retalhos de quatro ou cinco ferramentas avulsas que o contador costuma manter, reduzindo retrabalho, custo somado de mensalidades e risco de perder um prazo.',
+      'O FiscWise é um sistema de gestão para escritórios de contabilidade que unifica, em uma só plataforma, o controle de clientes, certificados digitais, calendário de obrigações fiscais, guias (DAS, DARF, GPS, ISS), honorários, fechamento mensal e portal do cliente — com inteligência artificial aplicada à rotina fiscal.\n\nNa prática, ele junta num só lugar a carteira, os prazos, as guias e os honorários que o contador costuma espalhar em planilhas, reduzindo retrabalho e o risco de perder um prazo.',
   },
   {
     id: 'faq-para-quem',
@@ -40,7 +40,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-certificados',
     question: 'Como o FiscWise controla certificados digitais que estão vencendo?',
     answer:
-      'O FiscWise guarda os certificados A1 num cofre criptografado e cadastra os A3 (que ficam em token ou cartão), com monitoramento automático de validade: o painel destaca os certificados que vencem em 30 e 15 dias, e cada uso do certificado fica registrado.\n\nEm uma carteira de algumas centenas de clientes, vence aproximadamente um certificado por dia — e um A1 expirado trava a emissão de notas. Os alertas tiram esse controle da planilha paralela.',
+      'O FiscWise guarda os certificados A1 num cofre criptografado e cadastra os A3 (que ficam em token ou cartão), com monitoramento automático de validade: o painel destaca os que vencem nos próximos 30 dias, e cada uso do certificado A1 fica registrado.\n\nEm uma carteira de algumas centenas de clientes, vence aproximadamente um certificado por dia — e um A1 expirado trava a emissão de notas. Os alertas tiram esse controle da planilha paralela.',
   },
   {
     id: 'faq-nfse-municipios',
@@ -76,7 +76,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-ia',
     question: 'Como a inteligência artificial ajuda na rotina contábil?',
     answer:
-      'A IA do FiscWise lê e classifica documentos fiscais, recomenda o enquadramento tributário e ajuda a priorizar as obrigações do dia — funcionando como um assistente que antecipa prazos e pendências.\n\nAntes de enviar texto ao modelo de IA, o FiscWise troca CPF e CNPJ nos formatos usuais por marcadores, no chat, na leitura de documentos e nos resumos. Assim o número verdadeiro não sai do FiscWise para a IA, em linha com a LGPD.',
+      'A IA do FiscWise lê e classifica documentos fiscais, resume os riscos e as pendências de cada cliente, simula o regime tributário mais vantajoso e responde dúvidas no chat. Os resultados são estimativas e devem ser validados pelo contador.\n\nAntes de enviar texto ao modelo de IA, o FiscWise troca CPF e CNPJ nos formatos usuais por marcadores, no chat, na leitura de documentos e nos resumos. Assim o número verdadeiro não sai do FiscWise para a IA, em linha com a LGPD.',
   },
   {
     id: 'faq-regimes',
@@ -88,7 +88,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-precos',
     question: 'Quanto custa o FiscWise? Como são os planos?',
     answer:
-      'São três planos: Intermediário, R$ 149 por mês, com até 80 clientes e 5 usuários; Premium, R$ 349 por mês, sem limite de clientes e usuários e com relatório em PDF das simulações; e Enterprise, sob consulta, com migração assistida e SLA dedicado. Nenhum cobra por nota emitida nem por guia processada. Todos têm o fechamento mensal com dossiê em PDF.\n\nIntermediário e Premium começam com 14 dias grátis, sem cartão de crédito, para testar com a própria carteira.',
+      'São três planos: Intermediário, R$ 149 por mês, com até 80 clientes e 5 usuários; Premium, R$ 349 por mês, sem limite de clientes e usuários e com relatório em PDF das simulações; e Enterprise, sob consulta, com contrato personalizado e ajuda para importar a carteira por planilha. Nenhum cobra por nota emitida nem por guia processada. Todos têm o fechamento mensal com dossiê em PDF.\n\nIntermediário e Premium começam com 14 dias grátis, sem cartão de crédito, para testar com a própria carteira.',
   },
   {
     id: 'faq-seguranca',
@@ -100,25 +100,25 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-migracao',
     question: 'Já uso outro sistema. A migração para o FiscWise é complicada?',
     answer:
-      'Não. A equipe acompanha o mapeamento das entidades (clientes, certificados, obrigações), valida os dados antes da importação e confere a carga depois.\n\nO prazo depende do volume de clientes e do histórico, e é combinado antes de começar.',
+      'Não. Os clientes entram por planilha. O calendário de obrigações é montado pelo sistema a partir do regime, do CNAE e do município de cada cliente, e os certificados A1 você sobe no cofre.\n\nNo plano Enterprise, a V-STACK ajuda a preparar a planilha.',
   },
 ]
 
 // ─── Diferenciais competitivos (fiéis ao produto real) ─────────────────────────
-// Ângulo: "um sistema no lugar de quatro" + cofre nativo + fechamento mensal
+// Ângulo: carteira, prazos, guias e honorários num só lugar + cofre nativo + fechamento mensal
 // + IA fiscal + sem taxa por nota. SEM Open Finance (não existe no produto).
 
 export const COMPETITOR_COMPARISON: CompetitorDifferential[] = [
   {
-    title: 'Um sistema no lugar de quatro',
+    title: 'Carteira, prazos, guias e honorários num só lugar',
     description:
-      'ERP contábil, cofre de certificados, automação fiscal e cobrança de honorários — tudo num painel só. Em vez de somar quatro mensalidades e integrar ferramentas frágeis, você opera a carteira inteira em um lugar.',
+      'Clientes, calendário de obrigações, guias, honorários, cofre de certificados e portal do cliente num painel só. Em vez de planilhas paralelas, você opera a carteira inteira em um lugar.',
     icon: 'Layers',
   },
   {
     title: 'Cofre de certificados nativo',
     description:
-      'Certificados A1 no cofre e A3 no cadastro, com alerta de validade (30 e 15 dias) e registro de cada uso, embutidos na operação — não um produto avulso contratado à parte.',
+      'Certificados A1 no cofre e A3 no cadastro; o painel destaca os que vencem nos próximos 30 dias e cada uso do A1 fica registrado, embutido na operação, não num produto avulso contratado à parte.',
     icon: 'ShieldCheck',
   },
   {
@@ -128,9 +128,9 @@ export const COMPETITOR_COMPARISON: CompetitorDifferential[] = [
     icon: 'FileText',
   },
   {
-    title: 'IA que antecipa prazos e pendências',
+    title: 'IA que resume riscos e pendências',
     description:
-      'A inteligência artificial lê documentos, recomenda regime e prioriza as obrigações do dia, com masking de CPF/CNPJ no chat, nos documentos e nos resumos (LGPD). Não é IA de marketing — é assistência na rotina fiscal real.',
+      'A inteligência artificial lê e classifica documentos, resume riscos e pendências de cada cliente e simula o regime, com CPF e CNPJ trocados por marcadores no chat, nos documentos e nos resumos (LGPD).',
     icon: 'Sparkles',
   },
   {

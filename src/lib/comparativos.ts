@@ -126,7 +126,7 @@ export const comparativos: Comparativo[] = [
         criterion: 'Cofre de certificados digitais com alerta de validade',
         why: 'Um A1 vencido trava a emissão de notas do cliente.',
         cells: [
-          { value: 'yes', note: 'A1 no cofre cifrado e A3 no cadastro, com alerta de 30 e 15 dias e registro de uso.' },
+          { value: 'yes', note: 'A1 no cofre cifrado e A3 no cadastro; o painel destaca os que vencem em 30 dias e o uso do A1 fica registrado.' },
           { value: 'depends', note: 'Depende da ferramenta; nem toda suíte de gestão tem cofre de certificados embutido.', confirm: true },
           { value: 'yes', note: 'É exatamente o que essa categoria de produto faz — mas isolada do resto.' },
           { value: 'no', note: 'Controle manual em planilha, com risco real de esquecer um vencimento.' },
@@ -174,9 +174,9 @@ export const comparativos: Comparativo[] = [
       },
       {
         criterion: 'IA aplicada à rotina fiscal',
-        why: 'Classificar documentos e priorizar prazos economiza tempo de equipe.',
+        why: 'Classificar documentos e resumir pendências economiza tempo de equipe.',
         cells: [
-          { value: 'yes', note: 'IA lê/classifica documentos e prioriza obrigações, com masking de CPF/CNPJ no chat e nos documentos (LGPD).' },
+          { value: 'yes', note: 'IA lê e classifica documentos, resume riscos e pendências de cada cliente e simula o regime, com CPF e CNPJ mascarados (LGPD).' },
           { value: 'depends', note: 'Cada vez mais comum, mas o escopo de IA varia muito entre ferramentas.', confirm: true },
           { value: 'no', note: 'Não se aplica.' },
           { value: 'no', note: 'Inexistente.' },
@@ -184,9 +184,9 @@ export const comparativos: Comparativo[] = [
       },
       {
         criterion: 'Custo somado de ferramentas',
-        why: 'Somar quatro mensalidades + integração frágil encarece e gera retrabalho.',
+        why: 'Somar mensalidades e planilhas paralelas encarece e gera retrabalho.',
         cells: [
-          { value: 'yes', note: 'Uma central no lugar de várias ferramentas: mensalidade por plano, sem taxa por nota.' },
+          { value: 'yes', note: 'Carteira, prazos, guias e honorários num só lugar: mensalidade por plano, sem taxa por nota.' },
           { value: 'depends', note: 'Depende de quantas ferramentas você ainda precisaria manter em paralelo.', confirm: true },
           { value: 'depends', note: 'Custo isolado da ferramenta + as outras que continuam necessárias.', confirm: true },
           { value: 'yes', note: 'Aparentemente "grátis" — o custo é o retrabalho e o risco escondidos.' },
@@ -195,7 +195,7 @@ export const comparativos: Comparativo[] = [
     ],
     verdict: {
       bestFor:
-        'Escritórios de contabilidade e BPO fiscal que querem unificar certificados, obrigações, guias, portal do cliente e honorários em uma só central feita para contadores — em vez de somar quatro ferramentas e integrá-las na mão.',
+        'Escritórios de contabilidade e BPO fiscal que querem unificar certificados, obrigações, guias, portal do cliente e honorários em uma só central feita para contadores, em vez de planilhas paralelas.',
       notFor:
         'Se o escritório já tem uma suíte contábil consolidada que atende bem e a dor não é a fragmentação de ferramentas, trocar tudo pode não compensar. O FiscWise brilha quando o problema é justamente a colcha de retalhos operacional — não como substituto de um sistema contábil tradicional já maduro na sua operação.',
     },
