@@ -71,7 +71,7 @@ const fiscwiseJsonLd = {
     description: 'Planos Intermediário (R$ 149/mês) e Premium (R$ 349/mês), com teste grátis de 14 dias sem cartão de crédito',
   },
   featureList: [
-    'Cofre de certificados digitais A1 e cadastro de A3, com alerta de validade',
+    'Cofre de certificados digitais A1 e cadastro de A3, com destaque dos que vencem em 30 dias',
     'Calendário de obrigações fiscais por regime, CNAE e município',
     'Controle de guias DAS, DARF, GPS e ISS',
     'Portal do cliente self-service',
@@ -131,7 +131,7 @@ const FEATURES = [
     title: 'Cofre de certificados A1/A3',
     description:
       'Os A1 ficam guardados com criptografia, os A3 entram no cadastro, e o painel destaca os que vencem nos próximos 30 dias. Cada uso do certificado A1 fica registrado.',
-    highlight: 'Alerta de validade',
+    highlight: 'Vencimentos em 30 dias',
   },
   {
     title: 'Notas fiscais (NFS-e)',
@@ -297,7 +297,7 @@ export default function FiscWisePage() {
 
                 <div className="mt-10 grid max-w-xl grid-cols-1 gap-4 sm:grid-cols-3">
                   <Stat value="1 lugar" label="carteira, prazos, guias e honorários" />
-                  <Stat value="A1" label="cofre com alerta de validade" />
+                  <Stat value="A1" label="cofre com destaque de vencimento" />
                   <Stat value="14 dias" label="de teste grátis, sem cartão" />
                 </div>
               </div>

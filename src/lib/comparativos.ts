@@ -123,7 +123,7 @@ export const comparativos: Comparativo[] = [
         ],
       },
       {
-        criterion: 'Cofre de certificados digitais com alerta de validade',
+        criterion: 'Cofre de certificados digitais com controle de validade',
         why: 'Um A1 vencido trava a emissão de notas do cliente.',
         cells: [
           { value: 'yes', note: 'A1 no cofre cifrado e A3 no cadastro; o painel destaca os que vencem em 30 dias e o uso do A1 fica registrado.' },

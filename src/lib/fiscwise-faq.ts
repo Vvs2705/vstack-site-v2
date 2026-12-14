@@ -40,7 +40,7 @@ export const FISCWISE_FAQ: FiscWiseFAQItem[] = [
     id: 'faq-certificados',
     question: 'Como o FiscWise controla certificados digitais que estão vencendo?',
     answer:
-      'O FiscWise guarda os certificados A1 num cofre criptografado e cadastra os A3 (que ficam em token ou cartão), com monitoramento automático de validade: o painel destaca os que vencem nos próximos 30 dias, e cada uso do certificado A1 fica registrado.\n\nEm uma carteira de algumas centenas de clientes, vence aproximadamente um certificado por dia — e um A1 expirado trava a emissão de notas. Os alertas tiram esse controle da planilha paralela.',
+      'O FiscWise guarda os certificados A1 num cofre criptografado e cadastra os A3 (que ficam em token ou cartão), com monitoramento automático de validade: o painel destaca os que vencem nos próximos 30 dias, e cada uso do certificado A1 fica registrado.\n\nEm uma carteira de algumas centenas de clientes, vence aproximadamente um certificado por dia — e um A1 expirado trava a emissão de notas. O destaque no painel tira esse controle da planilha paralela.',
   },
   {
     id: 'faq-nfse-municipios',
